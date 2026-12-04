@@ -12,7 +12,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - name: Récupérer le code du dépôt
         uses: actions/checkout@v5
@@ -46,6 +46,6 @@ jobs:
         run: |
           git config --global user.name "Catalog Bot"
           git config --global user.email "bot@github.com"
-          git add catalogues.json
+          git add catalogues.json off-cache.json
           git commit -m "Mise à jour automatique des catalogues" || exit 0
           git push
