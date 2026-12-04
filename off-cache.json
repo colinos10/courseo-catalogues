@@ -50,5 +50,23 @@
  "carrefour classic cafe moulu tradition": {
   "off": null,
   "checkedAt": 1796384096283
+ },
+ "l or espresso capsules de cafe": {
+  "off": {
+   "code": "8711000467138",
+   "name": "Capsules",
+   "quantity": "40 pièces",
+   "nutriScore": null,
+   "ecoScore": null,
+   "novaGroup": null,
+   "ingredients": null,
+   "energyKcal": null,
+   "fat": null,
+   "saturatedFat": null,
+   "sugars": null,
+   "salt": null,
+   "proteins": null
+  },
+  "checkedAt": 1796384351817
  }
 }
