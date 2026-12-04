@@ -48,6 +48,9 @@ jobs:
         run: |
           git config --global user.name "Catalog Bot"
           git config --global user.email "bot@github.com"
-          git add catalogues.json off-cache.json magasins.json
+          # On n'ajoute que les fichiers qui existent (magasins.json ou off-cache.json peuvent manquer au début)
+          for f in catalogues.json off-cache.json magasins.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           git commit -m "Mise à jour automatique des catalogues" || exit 0
           git push
