@@ -1,40 +1,85 @@
-[
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T01:11:23.396Z",
+  "locationLabel": "Paris 75003",
+  "catalogues": [],
+  "stores": [
     {
-        "id": "demo_carrefour",
-        "storeId": "carrefour",
-        "title": "Catalogue Promo Carrefour",
-        "validUntil": "Valable cette semaine",
-        "pdfUrl": "https://www.carrefour.fr/catalogues",
-        "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=600",
-        "products": [
-            {
-                "id": "p_demo_1_1",
-                "name": "Panier Fruits & Légumes de Saison",
-                "imageUrl": "https://images.unsplash.com/photo-1610832958506-ee5633619141?auto=format&fit=crop&q=80&w=400",
-                "originalPrice": 12.5,
-                "promoPrice": 7.99,
-                "description": "Sélection fraîcheur directement du producteur",
-                "category": "Alimentation"
-            }
-        ]
+      "storeId": "carrefour",
+      "name": "Carrefour",
+      "officialUrl": "https://www.carrefour.fr/catalogues",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
     },
     {
-        "id": "demo_lidl",
-        "storeId": "lidl",
-        "title": "Les Jours Heureux Lidl",
-        "validUntil": "Valable cette semaine",
-        "pdfUrl": "https://www.lidl.fr/c/catalogues-et-offres/s10022712",
-        "imageUrl": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&q=80&w=600",
-        "products": [
-            {
-                "id": "p_demo_2_1",
-                "name": "Chocolat Noir Bio Equitable",
-                "imageUrl": "https://images.unsplash.com/photo-1606312440539-c51c13d3c7a2?auto=format&fit=crop&q=80&w=400",
-                "originalPrice": 2.99,
-                "promoPrice": 1.49,
-                "description": "Tablette 100g premium",
-                "category": "Alimentation"
-            }
-        ]
+      "storeId": "leclerc",
+      "name": "E.Leclerc",
+      "officialUrl": "https://www.e.leclerc/catalogue",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "intermarche",
+      "name": "Intermarché",
+      "officialUrl": "https://www.intermarche.com/catalogues",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "auchan",
+      "name": "Auchan",
+      "officialUrl": "https://www.auchan.fr/catalogue/",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "lidl",
+      "name": "Lidl",
+      "officialUrl": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "aldi",
+      "name": "ALDI",
+      "officialUrl": "https://www.aldi.fr/catalogue.html",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "superu",
+      "name": "Magasins U",
+      "officialUrl": "https://www.coursesu.com/catalogues",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "monoprix",
+      "name": "Monoprix",
+      "officialUrl": "https://www.monoprix.fr/",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "franprix",
+      "name": "Franprix",
+      "officialUrl": "https://www.franprix.fr/",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "biocoop",
+      "name": "Biocoop",
+      "officialUrl": "https://www.biocoop.fr/",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
+    },
+    {
+      "storeId": "grandfrais",
+      "name": "Grand Frais",
+      "officialUrl": "https://www.grandfrais.com/",
+      "status": "unavailable",
+      "message": "Aucun catalogue extrait"
     }
-]
+  ]
+}
