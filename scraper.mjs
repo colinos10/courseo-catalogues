@@ -90,7 +90,19 @@ const httpsImage=v=>{
   if(!raw||typeof raw!=='string') return null;
   try{const u=new URL(raw.startsWith('//')?'https:'+raw:raw);return u.protocol==='https:'?u.href:null;}catch{return null;}
 };
-function offerEntry(store,{name,brand,price,oldPrice,unitPrice,deal,image,validFrom,validUntil},source){
+/**
+ * Promo réservée à la carte / l'appli du magasin ? Renvoie la phrase concernée (courte), sinon null.
+ * Ex. Bonial : "Offre réservée aux porteurs de Carte fidélité".
+ */
+export function loyaltyCondition(text){
+  const t=String(text??'');
+  if(!t) return null;
+  const re=/(lidl\s*plus|carte\s+(de\s+)?fid[ée]lit[ée]|porteurs?\s+de\s+(la\s+)?carte|avec\s+(la|votre|ma)\s+carte|carte\s+(club|carrefour|auchan|monoprix|intermarch[ée]|leclerc|picard)|club\s+carrefour|ma\s+carte\s+auchan|monop'?\s*fid|programme\s+de\s+fid[ée]lit[ée]|cr[ée]dit[ée]s?\s+sur\s+(la|votre)\s+(carte|cagnotte)|cagnott|avec\s+l'?\s*appli|via\s+l'?\s*appli|coupon\s+(à|a)\s+activer|bon\s+de\s+r[ée]duction)/i;
+  const sentence=t.split(/[\n\r]+|(?<=[.!])\s+/).map(x=>clean(x)).find(x=>re.test(x));
+  return sentence?sentence.slice(0,120):null;
+}
+
+function offerEntry(store,{name,brand,price,oldPrice,unitPrice,deal,image,validFrom,validUntil,loyalty},source){
   name=clean(name).slice(0,160);
   deal=clean(deal).replace(/^-$/,'').slice(0,80)||null;
   if(!store||!name||(price==null&&!deal)) return null;          // ni prix ni offre : rien à montrer
@@ -99,7 +111,8 @@ function offerEntry(store,{name,brand,price,oldPrice,unitPrice,deal,image,validF
     id:createHash('sha256').update([store,clean(brand).toLowerCase(),name.toLowerCase(),price??deal].join('|')).digest('hex').slice(0,32),
     storeId:store,name,brand:clean(brand).slice(0,80)||null,
     price,originalPrice:original,unitPrice:clean(unitPrice).slice(0,40)||null,deal,
-    imageUrl:httpsImage(image),validFrom:date(validFrom),validUntil:date(validUntil),source
+    imageUrl:httpsImage(image),validFrom:date(validFrom),validUntil:date(validUntil),source,
+    loyalty:loyaltyCondition([loyalty,deal].filter(Boolean).join('\n'))
   };
 }
 
@@ -117,7 +130,8 @@ function bonialOffers(data,url,forcedStore){
         price:toPrice(p.mainPrice),oldPrice:toPrice(p.secondaryPrice),
         unitPrice:p.priceByBaseUnit,deal:p.description,
         image:o.offerImages?.url?.large??o.offerImages?.url?.normal,
-        validFrom:o.validFrom,validUntil:o.validUntil
+        validFrom:o.validFrom,validUntil:o.validUntil,
+        loyalty:[o.description,p.conditions,o.conditions].filter(x=>typeof x==='string').join('\n')
       },url);
       if(item) out.push(item);
     }
@@ -145,7 +159,8 @@ export function parseOffers(html,url,forcedStore=null) {
             oldPrice:toPrice(o.oldPrice??o.originalPrice??o.regularPrice??o.referencePrice??o.priceBefore??o.strikePrice??o.prices?.oldPrice??o.priceData?.oldPrice??o.deal?.oldPrice),
             unitPrice:o.unitPrice??o.basePrice??o.prices?.unitPrice,
             image:o.image??o.imageUrl??o.images?.[0]??o.product?.image,
-            validFrom:o.validFrom??o.startDate,validUntil:o.validUntil??o.validTo??o.endDate
+            validFrom:o.validFrom??o.startDate,validUntil:o.validUntil??o.validTo??o.endDate,
+            loyalty:typeof o.description==='string'?o.description:null
           },url);
           if(item) out.push(item);
         }

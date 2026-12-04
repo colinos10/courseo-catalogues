@@ -89,3 +89,15 @@ test('reads the real Bonial offer format: brand, old price, unit price, deal, da
   assert.equal(o[1].originalPrice,null);assert.equal(o[1].unitPrice,'0.99€ / L');assert.equal(o[1].deal,null);
   assert.equal(o[2].price,null);assert.equal(o[2].deal,'Le 2ème à -50%');
 });
+
+test('détecte les promos réservées à la carte ou à l\'appli', async () => {
+  const { loyaltyCondition } = await import('./scraper.mjs');
+  assert.equal(
+    loyaltyCondition("Brut, Blanc, 75 cl.\nOffre réservée aux porteurs de Carte fidélité\rLa bouteille"),
+    'Offre réservée aux porteurs de Carte fidélité'
+  );
+  assert.equal(loyaltyCondition('Avec Lidl Plus : -30% sur le café'), 'Avec Lidl Plus : -30% sur le café');
+  assert.equal(loyaltyCondition('Soit 2,50 € crédités sur votre carte'), 'Soit 2,50 € crédités sur votre carte');
+  assert.equal(loyaltyCondition('Brut, Blanc, 75 cl.'), null);
+  assert.equal(loyaltyCondition(null), null);
+});
