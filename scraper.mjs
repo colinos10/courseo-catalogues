@@ -1,30 +1,12 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+import { stores, clean, storeId } from './common.mjs';
+export { stores, storeId } from './common.mjs';
 
-export const stores = [
-  ['carrefour','Carrefour','https://www.carrefour.fr/catalogues'],
-  ['leclerc','E.Leclerc','https://www.e.leclerc/catalogue'],
-  ['intermarche','Intermarché','https://www.intermarche.com/catalogues'],
-  ['auchan','Auchan','https://www.auchan.fr/catalogue/'],
-  ['lidl','Lidl','https://www.lidl.fr/c/catalogues-en-ligne/s10017753'],
-  ['aldi','ALDI','https://www.aldi.fr/catalogue.html'],
-  ['superu','Magasins U','https://www.coursesu.com/catalogues'],
-  ['monoprix','Monoprix','https://www.monoprix.fr/'],
-  ['franprix','Franprix','https://www.franprix.fr/'],
-  ['biocoop','Biocoop','https://www.biocoop.fr/'],
-  ['grandfrais','Grand Frais','https://www.grandfrais.com/'],
-].map(([id,name,url])=>({id,name,url}));
 const domains=['bonial.fr','carrefour.fr','e.leclerc','leclerc.fr','intermarche.com','auchan.fr','lidl.fr','aldi.fr','coursesu.com','magasins-u.com','monoprix.fr','franprix.fr','biocoop.fr','grandfrais.com'];
 export function allowed(raw) {
   try { const u=new URL(raw); return u.protocol==='https:' && !u.username && !u.password && (!u.port || u.port==='443') && domains.some(d=>u.hostname===d||u.hostname.endsWith('.'+d)); } catch { return false; }
-}
-const clean=s=>String(s??'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#(?:x([0-9a-f]+)|(\d+));/gi,(_,hex,decimal)=>{const n=parseInt(hex??decimal,hex?16:10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):'';}).replace(/\s+/g,' ').trim();
-export function storeId(name) {
-  const n=clean(name).normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,'');
-  if(n.includes('leclerc')) return 'leclerc';
-  if(n.includes('superu')||n.includes('systemeu')||n.includes('magasinsu')) return 'superu';
-  return stores.find(s=>n.includes(s.id))?.id??null;
 }
 const date=value=> {
   const text=String(value??'');if(!/^\d{4}-\d{2}-\d{2}/.test(text)||Number.isNaN(Date.parse(text)))return null;
@@ -233,19 +215,36 @@ export async function main() {
   // At most three public pages at once. Never retry a denied request or bypass a block.
   for(let i=0;i<sources.length;i+=3) results.push(...await Promise.all(sources.slice(i,i+3).map(s=>fetchDocument(s.url,s.id))));
   const feed=mergeFeed(results,previous);
-  // Infos Open Food Facts (Nutri-Score...) ajoutées une fois ici, au lieu d'être cherchées par chaque téléphone
-  let off=null;
+  const save=async()=>{const temporary=output+'.tmp';await writeFile(temporary,JSON.stringify(feed,null,2)+'\n');await rename(temporary,output);};
+
+  // 1) Infos Open Food Facts déjà connues (cache) : appliquées sans aucune requête, puis on enregistre tout de suite.
+  //    Ainsi, même si la suite est interrompue, les catalogues et promos du jour sont sauvegardés.
+  let enrich=null,cache=null,cachePath=null,saveCache=null;
   if(process.env.OFF!=='0' && feed.offers.length) {
-    const {enrichOffers,loadCache,saveCache,politeClient}=await import('./off.mjs');
-    const cachePath=process.env.OFF_CACHE??'off-cache.json';
-    const cache=await loadCache(cachePath);
-    off=await enrichOffers(feed.offers,cache,{get:politeClient(),budget:Number(process.env.OFF_BUDGET??80)});
-    await saveCache(cachePath,cache);
+    const mod=await import('./off.mjs');
+    enrich=mod.enrichOffers;saveCache=mod.saveCache;
+    cachePath=process.env.OFF_CACHE??'off-cache.json';
+    cache=await mod.loadCache(cachePath);
+    await enrich(feed.offers,cache,{get:async()=>null,budget:0});
   }
-  const temporary=output+'.tmp';await writeFile(temporary,JSON.stringify(feed,null,2)+'\n');await rename(temporary,output);
-  // Magasins autour du point (OpenStreetMap), une fois par semaine au plus
+  await save();
+  console.log(`Catalogues enregistrés : ${feed.catalogues.length} catalogues, ${feed.offers.length} promos.`);
+
+  // 2) Magasins autour du point (OpenStreetMap), une fois par semaine au plus
   const {updateStores}=await import('./stores.mjs');
   const magasins=await updateStores({lat:Number(process.env.LATITUDE??'48.8558'),lng:Number(process.env.LONGITUDE??'2.3494'),radius:Number(process.env.STORES_RADIUS??2500),label:[process.env.CITY??'Paris',process.env.POSTAL_CODE??'75003'].join(' ')});
+  console.log('Magasins :',JSON.stringify(magasins));
+
+  // 3) Nouvelles recherches Open Food Facts : 10 minutes maximum, sauvegarde tous les 10 produits
+  let off=null;
+  if(enrich) {
+    const {politeClient}=await import('./off.mjs');
+    const minutes=Number(process.env.OFF_MINUTES??10);
+    const progress=async()=>{await save();await saveCache(cachePath,cache);};
+    off=await enrich(feed.offers,cache,{get:politeClient(),budget:Number(process.env.OFF_BUDGET??80),
+      deadline:Date.now()+minutes*60_000,log:line=>console.log(line),onProgress:progress});
+    await progress();
+  }
   console.log(JSON.stringify({magasins,catalogues:feed.catalogues.length,offers:feed.offers.length,openFoodFacts:off,withNutriScore:feed.offers.filter(o=>o.off?.nutriScore).length,offersPerStore:Object.fromEntries(stores.map(s=>[s.id,feed.offers.filter(o=>o.storeId===s.id).length])),stores:feed.stores.map(s=>({store:s.storeId,status:s.status,message:s.message}))},null,2));
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) await main();

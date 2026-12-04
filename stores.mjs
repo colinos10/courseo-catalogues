@@ -4,7 +4,7 @@
 // service gratuit et partagé dont il faut ménager les serveurs.
 
 import { readFile, writeFile, rename } from 'node:fs/promises';
-import { storeId as catalogStoreId } from './scraper.mjs';
+import { storeId as catalogStoreId } from './common.mjs';
 
 const OVERPASS = 'https://overpass-api.de/api/interpreter';
 const USER_AGENT = 'CourseoCatalogBot/1.0 (+https://github.com/colinos10/courseo-catalogues)';

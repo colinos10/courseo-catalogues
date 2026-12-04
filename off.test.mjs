@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {bestMatch,summarize,enrichOffers,tokens,cacheKey,politeClient} from './off.mjs';
+import {bestMatch,summarize,enrichOffers,tokens,cacheKey,politeClient,RATE_LIMITED} from './off.mjs';
 
 const carteNoire={code:'3016570001030',product_name:'Café en grains Espresso Brésil',brands:'Carte Noire',nutriscore_grade:'unknown',ecoscore_grade:'c',nova_group:1,nutriments:{'energy-kcal_100g':2}};
 const meo={code:'3165950210151',product_name:'Espresso Café en grains',brands:'Méo',nutriscore_grade:'a'};
@@ -55,10 +55,31 @@ test('not found is remembered for a week, found for a month',async()=>{
   await enrichOffers([{brand:'INCONNU',name:'Produit mystère rare'}],cache,{get:g,now:8*day});
   assert.ok(g.calls.length>0);
 });
-test('the polite client waits, retries after 429 and identifies itself',async()=>{
+test('the polite client identifies itself, retries once after a network error, and stops on 429',async()=>{
   const waits=[];let n=0;const seen=[];
-  const fetchImpl=async(url,opt)=>{seen.push(opt.headers['user-agent']);n++;return n===1?{status:429,ok:false}:{status:200,ok:true,json:async()=>({products:[1]})};};
-  const get=politeClient(fetchImpl,{gapMs:6500,wait:async ms=>{waits.push(ms);}});
+  const flaky=async(url,opt)=>{seen.push(opt.headers['user-agent']);n++;if(n===1) throw new Error('reset');return {status:200,ok:true,json:async()=>({products:[1]})};};
+  const get=politeClient(flaky,{gapMs:6500,wait:async ms=>{waits.push(ms);}});
   assert.deepEqual(await get('https://x'),{products:[1]});
-  assert.equal(n,2);assert.ok(waits.includes(30000));assert.match(seen[0],/CourseoCatalogBot/);
+  assert.equal(n,2);assert.ok(waits.includes(5000));assert.match(seen[0],/CourseoCatalogBot/);
+  const limited=politeClient(async()=>({status:429,ok:false}),{wait:async()=>{}});
+  assert.equal(await limited('https://x'),RATE_LIMITED);
+});
+test('after a 429, no more requests this night; the rest is postponed, nothing wrong is cached',async()=>{
+  let calls=0;const get=async()=>{calls++;return RATE_LIMITED;};
+  const offers=[{brand:'LACTEL',name:'Lait UHT'},{brand:'CARTE NOIRE',name:'Café en grains'},{brand:'L OR',name:'Capsules café XXL'}];
+  const cache={};const lines=[];
+  const st=await enrichOffers(offers,cache,{get,log:l=>lines.push(l)});
+  assert.equal(calls,1);assert.equal(st.postponed,3);assert.match(st.stopReason,/ralentir/);
+  assert.deepEqual(cache,{});assert.ok(lines.some(l=>l.includes('reprendra')));
+});
+test('the time limit stops new requests but keeps what is already known',async()=>{
+  let t=0;const get=async()=>{t+=60000;return {products:[]};};
+  const offers=Array.from({length:5},(_,i)=>({brand:'MARQUE'+i,name:'Produit numéro '+i}));
+  const st=await enrichOffers(offers,{},{get,clock:()=>t,deadline:120000});
+  assert.match(st.stopReason,/temps/);assert.ok(st.postponed>=2);
+});
+test('progress lines name each product and its result',async()=>{
+  const lines=[];
+  await enrichOffers([{brand:'LACTEL',name:'Lait U.H.T. "Format XXL"'}],{},{get:fakeGet({'brands_tags=lactel':{products:[lactel]}}),log:l=>lines.push(l)});
+  assert.match(lines[0],/OFF 1\/1 · LACTEL Lait.*trouvé « Lait UHT demi-écrémé » \(Nutri-Score : B\)/);
 });
