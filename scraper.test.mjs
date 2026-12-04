@@ -71,3 +71,21 @@ test('expired offers are dropped and the feed keeps them per store',()=>{
   const feed=mergeFeed([{items:[],offers:[o('a','2026-12-03'),o('b','2026-12-10'),o('c',null)]}],[],now);
   assert.deepEqual(feed.offers.map(x=>x.id),['b','c']);
 });
+test('reads the real Bonial offer format: brand, old price, unit price, deal, dates',()=>{
+  const offer=(title,brand,main,second,extra={})=>({type:'OFFER',publisherName:'Carrefour',title,brand,
+    offerImages:{url:{large:'https://content-media.bonial.biz/x/y.jpeg?impolicy=SEO-OFFER'}},
+    validFrom:'2026-12-07T23:00:00.000+0000',validUntil:'2026-12-21T22:55:00.000+0000',
+    prices:{mainPrice:main,secondaryPrice:second,priceByBaseUnit:'',description:'-',...extra}});
+  const html='<script id="__NEXT_DATA__">'+JSON.stringify({props:{pageProps:{pageInformation:{offers:{main:{items:[
+    offer('Café en grains','CARTE NOIRE',13.17,19.95,{description:'Promo : 34%'}),
+    offer('Lait U.H.T. "Format XXL"','LACTEL',11.89,0,{priceByBaseUnit:'0.99€ / L'}),
+    offer('SUR TOUS LES FILTRES À CAFÉ','MELITTA',0,0,{description:'Le 2ème à -50%'}),
+    offer('Rien','X',0,0)
+  ]},topRanked:{items:[]}}}}}})+'</script>';
+  const o=parseOffers(html,'https://www.bonial.fr/Enseignes/Carrefour','carrefour');
+  assert.equal(o.length,3);
+  assert.equal(o[0].brand,'CARTE NOIRE');assert.equal(o[0].price,13.17);assert.equal(o[0].originalPrice,19.95);assert.equal(o[0].deal,'Promo : 34%');
+  assert.equal(o[0].validFrom,'2026-12-08');assert.equal(o[0].validUntil,'2026-12-21');
+  assert.equal(o[1].originalPrice,null);assert.equal(o[1].unitPrice,'0.99€ / L');assert.equal(o[1].deal,null);
+  assert.equal(o[2].price,null);assert.equal(o[2].deal,'Le 2ème à -50%');
+});

@@ -108,16 +108,39 @@ const httpsImage=v=>{
   if(!raw||typeof raw!=='string') return null;
   try{const u=new URL(raw.startsWith('//')?'https:'+raw:raw);return u.protocol==='https:'?u.href:null;}catch{return null;}
 };
-function offerEntry(store,{name,brand,price,oldPrice,unitPrice,image,validFrom,validUntil},source){
+function offerEntry(store,{name,brand,price,oldPrice,unitPrice,deal,image,validFrom,validUntil},source){
   name=clean(name).slice(0,160);
-  if(!store||!name||price==null) return null;
-  const original=oldPrice!=null&&oldPrice>price?oldPrice:null;
+  deal=clean(deal).replace(/^-$/,'').slice(0,80)||null;
+  if(!store||!name||(price==null&&!deal)) return null;          // ni prix ni offre : rien à montrer
+  const original=price!=null&&oldPrice!=null&&oldPrice>price?oldPrice:null;
   return {
-    id:createHash('sha256').update([store,name.toLowerCase(),price].join('|')).digest('hex').slice(0,32),
+    id:createHash('sha256').update([store,clean(brand).toLowerCase(),name.toLowerCase(),price??deal].join('|')).digest('hex').slice(0,32),
     storeId:store,name,brand:clean(brand).slice(0,80)||null,
-    price,originalPrice:original,unitPrice:clean(unitPrice).slice(0,40)||null,
+    price,originalPrice:original,unitPrice:clean(unitPrice).slice(0,40)||null,deal,
     imageUrl:httpsImage(image),validFrom:date(validFrom),validUntil:date(validUntil),source
   };
+}
+
+/** Format réel des pages Bonial : pageInformation.offers.{main,otherPublishers,topRanked}.items */
+function bonialOffers(data,url,forcedStore){
+  const groups=data?.props?.pageProps?.pageInformation?.offers;
+  if(!groups||typeof groups!=='object') return [];
+  const out=[];
+  for(const group of Object.values(groups)) {
+    for(const o of (Array.isArray(group?.items)?group.items:[])) {
+      if(o?.type!=='OFFER') continue;
+      const p=o.prices??{};
+      const item=offerEntry(storeId(o.publisherName??'')??forcedStore,{
+        name:o.title,brand:o.brand,
+        price:toPrice(p.mainPrice),oldPrice:toPrice(p.secondaryPrice),
+        unitPrice:p.priceByBaseUnit,deal:p.description,
+        image:o.offerImages?.url?.large??o.offerImages?.url?.normal,
+        validFrom:o.validFrom,validUntil:o.validUntil
+      },url);
+      if(item) out.push(item);
+    }
+  }
+  return out;
 }
 
 /** Offres produit d'une page : objets JSON qui ont un nom ET un prix, puis texte alt "Promo X à 8,99 € dans le catalogue Y". */
@@ -125,6 +148,8 @@ export function parseOffers(html,url,forcedStore=null) {
   const out=[];
   for(const match of html.matchAll(/<script\b[^>]*\bid=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/gi)) {
     let data; try { data=JSON.parse(match[1]); } catch { continue; }
+    const known=bonialOffers(data,url,forcedStore);
+    if(known.length) { out.push(...known); continue; }   // format connu : pas de recherche générique
     let visited=0;
     (function walk(o,depth=0){
       if(!o||typeof o!=='object'||depth>25||++visited>40000) return;
