@@ -1,71 +1,561 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T01:11:23.396Z",
+  "generatedAt": "2026-12-04T01:20:33.432Z",
   "locationLabel": "Paris 75003",
-  "catalogues": [],
+  "catalogues": [
+    {
+      "id": "437767f671d4fce533a85a0a8f752d27",
+      "storeId": "carrefour",
+      "title": "Carrefour",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-14",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "6b643f4750e13b1133f972ddfa3a96a5",
+      "storeId": "carrefour",
+      "title": "Prêt pour un Noël magique ?",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-24",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "e9d7488b5a8fe91ccf9b941daf462bcb",
+      "storeId": "carrefour",
+      "title": "ma Parapharmacie",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "cc30453995373ce7c1d5621848533877",
+      "storeId": "carrefour",
+      "title": "CAVE",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-14",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "795bde1b0ff2ab0f167445235d2d7ce9",
+      "storeId": "carrefour",
+      "title": "LES NOUVEAUTÉS",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-02",
+      "validUntil": "2027-01-04",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "ead3d4a3113218d6eb116778b3f1978f",
+      "storeId": "carrefour",
+      "title": "Prêt pour un Noël magique ?",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-11-03",
+      "validUntil": "2026-12-07",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "9023519a3d591e1acc8e7874cb1e12df",
+      "storeId": "carrefour",
+      "title": "Prêt pour un Noël magique ?",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "1cc25e00b8d99313259cd45902c58579",
+      "storeId": "carrefour",
+      "title": "Prêt à jouer avec Nous?",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-10-13",
+      "validUntil": "2026-12-07",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "09ed3c7c706f20647d9d03409285e0e7",
+      "storeId": "carrefour",
+      "title": "Prêt pour une Noël magique ?",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-11-17",
+      "validUntil": "2026-12-24",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "72d891d7522be9a819f5f2048e93cda7",
+      "storeId": "carrefour",
+      "title": "Carrefour",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-11-24",
+      "validUntil": "2026-12-07",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "8b30c6743a323ba0591617537389a64b",
+      "storeId": "carrefour",
+      "title": "Carrefour",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-11-24",
+      "validUntil": "2026-12-24",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "7178631309d98ccd1a3e6489e4c79849",
+      "storeId": "leclerc",
+      "title": "LES PRÉPARATIFS DES FÊTES À PRIX E.LECLERC",
+      "url": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-12",
+      "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "fb7c1e8b9c76db204384aca4ac26e436",
+      "storeId": "leclerc",
+      "title": "CARTE TRAITEUR SPÉCIAL FÊTES",
+      "url": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "validFrom": "2026-11-24",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "7465e1de44d694dcd61ff239fc936338",
+      "storeId": "leclerc",
+      "title": "NOËL SERA CULTUREL",
+      "url": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "validFrom": "2026-11-10",
+      "validUntil": "2026-12-19",
+      "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "b8df5516d60619977a12454b2f7c1bc2",
+      "storeId": "intermarche",
+      "title": "Il était une fois Noël.",
+      "url": "https://www.bonial.fr/Enseignes/Intermarche",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Intermarche",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "8c65dba01463f97431db106142ef01dd",
+      "storeId": "intermarche",
+      "title": "Il était une fois Noël. Spécial cadeaux",
+      "url": "https://www.bonial.fr/Enseignes/Intermarche",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Intermarche",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "eac2f6d4fc8dacd46cee92b84f212be5",
+      "storeId": "intermarche",
+      "title": "Il était une fois Noël.",
+      "url": "https://www.bonial.fr/Enseignes/Intermarche",
+      "validFrom": "2026-11-24",
+      "validUntil": "2026-12-06",
+      "source": "https://www.bonial.fr/Enseignes/Intermarche",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "f97f5a5125573efa629d911d41de288d",
+      "storeId": "intermarche",
+      "title": "DEMAIN, C'EST NOËL.",
+      "url": "https://www.bonial.fr/Enseignes/Intermarche",
+      "validFrom": "2026-10-20",
+      "validUntil": "2026-12-06",
+      "source": "https://www.bonial.fr/Enseignes/Intermarche",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "dc46a42cc9398335f71ff6a4d050c213",
+      "storeId": "intermarche",
+      "title": "Les menus de fêtes À partir de 10€ par personne",
+      "url": "https://www.bonial.fr/Enseignes/Intermarche",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Intermarche",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "58fddcb8975b563e36c8109bc928f854",
+      "storeId": "auchan",
+      "title": "Noël, chocolats hypers Du 01/12 au 06/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4942-KuTiJYy2?version=V1",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-06",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "12f64446d240214af67b286e42829ef3",
+      "storeId": "auchan",
+      "title": "Idées cadeaux Du 01/12 au 13/12/2026",
+      "url": "https://www.auchan.fr/catalogue/5052-1JXtzNoH?version=V1",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-13",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "e849311226c06969b31a62dd6f5d0320",
+      "storeId": "auchan",
+      "title": "Parapharmacie, beauté Du 01/12 au 24/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4231-Unhf3OTz?version=V1",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-24",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "a98fb703a532488123d78b8f0064bc26",
+      "storeId": "auchan",
+      "title": "Vins, Champagnes, Alcools Du 26/11 au 31/12/2026",
+      "url": "https://www.auchan.fr/catalogue/5123-grkqIzal?version=V1",
+      "validFrom": "2026-11-26",
+      "validUntil": "2026-12-31",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "1c5ea5047a4eaa10b44ab0525a32e192",
+      "storeId": "auchan",
+      "title": "Sélection traiteur fêtes Du 24/11 au 31/12/2026",
+      "url": "https://www.auchan.fr/catalogue/6111-5GbDQl8H?version=V1",
+      "validFrom": "2026-11-24",
+      "validUntil": "2026-12-31",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "3080dfb740c083c93f558b920179d6d5",
+      "storeId": "auchan",
+      "title": "Tenues Noël & réveillons Du 17/11 au 24/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4440-ZcQo6P25?version=V1",
+      "validFrom": "2026-11-17",
+      "validUntil": "2026-12-24",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "034777aa8246d61ab280a7f2ca1d3dd7",
+      "storeId": "auchan",
+      "title": "Décorations Noël & fêtes Du 10/11 au 24/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4452-kn3HoOJB?version=V1",
+      "validFrom": "2026-11-10",
+      "validUntil": "2026-12-24",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "d306177708a1fc4daf0bbe2950b7dfa9",
+      "storeId": "auchan",
+      "title": "Bijoux pour les fêtes Du 20/10 au 31/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4239-DyYmU1BH?version=V1",
+      "validFrom": "2026-10-20",
+      "validUntil": "2026-12-31",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "1cc32a959f733c70a8cb7f4ea6d7051b",
+      "storeId": "auchan",
+      "title": "Noël, chocolats supers Du 01/12 au 05/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4943-p4tcL6xF?version=V1",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-05",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "75b21e022ac86f8149d08c9c3ac4c5e6",
+      "storeId": "auchan",
+      "title": "Les promos du moment Du 01/12 au 13/12/2026",
+      "url": "https://www.auchan.fr/catalogue/6091-cokVmqFg?version=V1",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-13",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "694411a1b97a07df5f8853461d477b76",
+      "storeId": "auchan",
+      "title": "Bons plans du week end Du 03/12 au 06/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4828-HhWdvmMB?version=V1",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-06",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "38629089b0a7ae924f6d4e022728f1fb",
+      "storeId": "auchan",
+      "title": "Fruits légumes exotiques Du 03/12 au 06/12/2026",
+      "url": "https://www.auchan.fr/catalogue/6064-sgfnCdbL?version=V1",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-06",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "69b579d008ea4cc1ac0d45a6fa114c05",
+      "storeId": "auchan",
+      "title": "Jouets de Noël Du 16/10 au 06/12/2026",
+      "url": "https://www.auchan.fr/catalogue/4253-EfwQqVKz?version=V1",
+      "validFrom": "2026-10-16",
+      "validUntil": "2026-12-06",
+      "source": "https://www.auchan.fr/catalogue/",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "5c1c227d6ddcea70eb0b79e25ce8a755",
+      "storeId": "auchan",
+      "title": "Les offres du moment",
+      "url": "https://www.bonial.fr/Enseignes/Auchan",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-06",
+      "source": "https://www.bonial.fr/Enseignes/Auchan",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "6cfd868b75b77e640b7c1043d79a837e",
+      "storeId": "auchan",
+      "title": "Les offres du moment",
+      "url": "https://www.bonial.fr/Enseignes/Auchan",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Auchan",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "4ce2951396aee571d7949161fe0dea05",
+      "storeId": "lidl",
+      "title": "Du 03/12 au 09/12 Les promos de la semaine",
+      "url": "https://www.lidl.fr/l/catalogue-de-la-semaine/du-03-12-au-09-12-les-promos-de-la-semaine/ar/0?_ab=1&lf=HHZ+-+F",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "c8f052d6b1704e8f4c3ba984573d30cf",
+      "storeId": "lidl",
+      "title": "Catalogue de Noël Du 29/10 au 27/12",
+      "url": "https://www.lidl.fr/l/catalogue-de-la-semaine/catalogue-de-noel-du-29-10-au-27-12/ar/0",
+      "validFrom": "2026-10-29",
+      "validUntil": "2026-12-27",
+      "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
+      "stale": false,
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "228fc7d86c85e72e6758a7042f7b28f4",
+      "storeId": "lidl",
+      "title": "Tout schuss !",
+      "url": "https://www.bonial.fr/Enseignes/Lidl",
+      "validFrom": "2026-11-19",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "f8ef7c24dcb612364b78a92d07274d18",
+      "storeId": "aldi",
+      "title": "FÊTES DE LA TENTATION",
+      "url": "https://www.bonial.fr/Enseignes/Aldi",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-07",
+      "source": "https://www.bonial.fr/Enseignes/Aldi",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "254aec2b7b0b1034e8889a8ced684220",
+      "storeId": "superu",
+      "title": "SUPER U",
+      "url": "https://www.bonial.fr/Enseignes/Super-U",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Super-U",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "d19c2db7edf430831ea15eda720e838d",
+      "storeId": "superu",
+      "title": "SUPER U",
+      "url": "https://www.bonial.fr/Enseignes/Super-U",
+      "validFrom": "2026-11-24",
+      "validUntil": "2026-12-06",
+      "source": "https://www.bonial.fr/Enseignes/Super-U",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "f5a5584a8dbda20aca06365351340143",
+      "storeId": "monoprix",
+      "title": "MONOPRIX",
+      "url": "https://www.bonial.fr/Enseignes/Monoprix",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Monoprix",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    },
+    {
+      "id": "b8a76af7dabdf450b46480c3a300a219",
+      "storeId": "grandfrais",
+      "title": "GRAND FRAIS",
+      "url": "https://www.bonial.fr/Enseignes/Grand-Frais",
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-12",
+      "source": "https://www.bonial.fr/Enseignes/Grand-Frais",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-04T01:20:33.432Z"
+    }
+  ],
   "stores": [
     {
       "storeId": "carrefour",
       "name": "Carrefour",
       "officialUrl": "https://www.carrefour.fr/catalogues",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "leclerc",
       "name": "E.Leclerc",
       "officialUrl": "https://www.e.leclerc/catalogue",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "intermarche",
       "name": "Intermarché",
       "officialUrl": "https://www.intermarche.com/catalogues",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "auchan",
       "name": "Auchan",
       "officialUrl": "https://www.auchan.fr/catalogue/",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "lidl",
       "name": "Lidl",
       "officialUrl": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "aldi",
       "name": "ALDI",
       "officialUrl": "https://www.aldi.fr/catalogue.html",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "superu",
       "name": "Magasins U",
       "officialUrl": "https://www.coursesu.com/catalogues",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "monoprix",
       "name": "Monoprix",
       "officialUrl": "https://www.monoprix.fr/",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     },
     {
       "storeId": "franprix",
       "name": "Franprix",
       "officialUrl": "https://www.franprix.fr/",
       "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "message": "Source indisponible (HTTP 403)"
     },
     {
       "storeId": "biocoop",
@@ -78,8 +568,8 @@
       "storeId": "grandfrais",
       "name": "Grand Frais",
       "officialUrl": "https://www.grandfrais.com/",
-      "status": "unavailable",
-      "message": "Aucun catalogue extrait"
+      "status": "ok",
+      "message": "Catalogues récupérés"
     }
   ]
 }
