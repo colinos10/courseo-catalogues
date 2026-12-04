@@ -68,5 +68,27 @@
    "proteins": null
   },
   "checkedAt": 1796384351817
+ },
+ "carte noire cafe moulu": {
+  "off": {
+   "code": "8000070200111",
+   "name": "Café moulu Décaféiné intensité 6",
+   "quantity": "2 x 250 g",
+   "nutriScore": null,
+   "ecoScore": null,
+   "novaGroup": 1,
+   "ingredients": "Café moulu décaféiné.",
+   "energyKcal": null,
+   "fat": null,
+   "saturatedFat": null,
+   "sugars": null,
+   "salt": null,
+   "proteins": null
+  },
+  "checkedAt": 1796395633239
+ },
+ "l or barista capsules de cafe xxl": {
+  "off": null,
+  "checkedAt": 1796395633239
  }
 }
