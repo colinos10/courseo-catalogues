@@ -38,4 +38,9 @@ test('the store list is refreshed at most once a week, and never replaced by an 
   assert.equal(r.updated,false);assert.equal(JSON.parse(await readFile(path,'utf8')).stores.length,1);
   const down=async()=>({ok:false,status:504});
   assert.match((await updateStores({path,fetchImpl:down,now:new Date('2026-12-30T05:00:00Z')})).reason,/504/);
+  // le premier serveur est saturé, le deuxième répond : la liste est mise à jour
+  let tried=[];
+  const second=async(url)=>{tried.push(url);return tried.length===1?{ok:false,status:429}:{ok:true,json:async()=>({elements:[{type:'node',id:9,lat:48.86,lon:2.35,tags:{brand:'Monoprix'}}]})};};
+  const r2=await updateStores({path,fetchImpl:second,now:new Date('2027-01-10T05:00:00Z')});
+  assert.equal(r2.updated,true);assert.equal(tried.length,2);
 });

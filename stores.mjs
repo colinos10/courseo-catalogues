@@ -6,7 +6,12 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { storeId as catalogStoreId } from './common.mjs';
 
-const OVERPASS = 'https://overpass-api.de/api/interpreter';
+// Plusieurs serveurs Overpass publics : si le principal est saturé, on essaie le suivant.
+const OVERPASS_SERVERS = [
+  'https://overpass-api.de/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
+  'https://maps.mail.ru/osm/tools/overpass/api/interpreter'
+];
 const USER_AGENT = 'CourseoCatalogBot/1.0 (+https://github.com/colinos10/courseo-catalogues)';
 const WEEK = 7 * 86_400_000;
 
@@ -62,7 +67,7 @@ export function parseOverpass(data) {
 /** Met à jour magasins.json si le fichier a plus d'une semaine (ou n'existe pas). */
 export async function updateStores({
   path = 'magasins.json', lat = 48.8558, lng = 2.3494, radius = 2500, label = 'Paris 75003',
-  fetchImpl = fetch, now = new Date(), force = false
+  fetchImpl = fetch, now = new Date(), force = false, servers = OVERPASS_SERVERS
 } = {}) {
   let previous = null;
   try { previous = JSON.parse(await readFile(path, 'utf8')); } catch { /* premier passage */ }
@@ -70,19 +75,25 @@ export async function updateStores({
   if (!force && sameArea && now - new Date(previous.generatedAt) < WEEK) {
     return { updated: false, reason: 'à jour (moins d’une semaine)', count: previous.stores?.length ?? 0 };
   }
-  let response;
-  try {
-    response = await fetchImpl(OVERPASS, {
-      method: 'POST',
-      headers: { 'user-agent': USER_AGENT, 'content-type': 'application/x-www-form-urlencoded' },
-      body: 'data=' + encodeURIComponent(overpassQuery(lat, lng, radius)),
-      signal: AbortSignal.timeout(90000)
-    });
-  } catch (e) {
-    return { updated: false, reason: 'Overpass injoignable : ' + e.message, count: previous?.stores?.length ?? 0 };
+  const errors = [];
+  let data = null;
+  for (const server of servers) {
+    try {
+      const response = await fetchImpl(server, {
+        method: 'POST',
+        headers: { 'user-agent': USER_AGENT, 'content-type': 'application/x-www-form-urlencoded', accept: 'application/json' },
+        body: 'data=' + encodeURIComponent(overpassQuery(lat, lng, radius)),
+        signal: AbortSignal.timeout(90000)
+      });
+      if (!response.ok) { errors.push(`${new URL(server).host} HTTP ${response.status}`); continue; }
+      data = await response.json();
+      break;
+    } catch (e) {
+      errors.push(`${new URL(server).host} : ${e.message}`);
+    }
   }
-  if (!response.ok) return { updated: false, reason: `Overpass HTTP ${response.status}`, count: previous?.stores?.length ?? 0 };
-  const stores = parseOverpass(await response.json());
+  if (!data) return { updated: false, reason: 'Overpass indisponible (' + errors.join(' ; ') + ')', count: previous?.stores?.length ?? 0 };
+  const stores = parseOverpass(data);
   if (!stores.length && previous?.stores?.length) {
     return { updated: false, reason: 'réponse vide, ancienne liste conservée', count: previous.stores.length };
   }
