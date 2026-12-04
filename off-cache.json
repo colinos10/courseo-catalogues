@@ -1,0 +1,50 @@
+{
+ "charles lafitte belle cuvee aop champagne": {
+  "off": null,
+  "checkedAt": 1796381795264
+ },
+ "labeyrie bloc de foie gras de canard igp du sud ouest avec morceaux": {
+  "off": {
+   "code": "3033610020547",
+   "name": "Bloc de foie gras de canard du sud ouest",
+   "quantity": null,
+   "nutriScore": null,
+   "ecoScore": null,
+   "novaGroup": null,
+   "ingredients": null,
+   "energyKcal": 511,
+   "fat": 53,
+   "saturatedFat": 23,
+   "sugars": 1.6,
+   "salt": 1.1,
+   "proteins": 6.4
+  },
+  "checkedAt": 1796381795264
+ },
+ "lindt sur tous les coffrets champs elysees 395 g a 482 g": {
+  "off": null,
+  "checkedAt": 1796381795264
+ },
+ "tex boots femme": {
+  "off": null,
+  "checkedAt": 1796381795264
+ },
+ "lactel lait uht format xxl": {
+  "off": {
+   "code": "3428272950064",
+   "name": "Lait bio et engagé demi-écrémé stérilisé UHT",
+   "quantity": "6 L (6x1L)",
+   "nutriScore": "b",
+   "ecoScore": "b",
+   "novaGroup": 1,
+   "ingredients": "LAIT DEMI-ÉCRÉMÉ STERILISÉ U.H.T. ISSU DE L'AGRICULTURE BIOLOGIQUE",
+   "energyKcal": 45,
+   "fat": 1.5,
+   "saturatedFat": 1,
+   "sugars": 4.8,
+   "salt": 0.1,
+   "proteins": 3.2
+  },
+  "checkedAt": 1796381795264
+ }
+}
