@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T14:47:13.232Z",
+  "generatedAt": "2026-12-04T14:51:59.194Z",
   "offers": [
     {
       "id": "2cd8ffeb1954e98f655be7b18b4a09a5",
@@ -15,7 +15,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "61860753b0859e8bab771ff27dfbdad9",
@@ -30,7 +30,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z",
+      "fetchedAt": "2026-12-04T14:51:59.194Z",
       "off": {
         "code": "3033610020547",
         "name": "Bloc de foie gras de canard du sud ouest",
@@ -60,7 +60,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "571bd605974cd8e592516ffe5999c60a",
@@ -75,7 +75,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "12f552d5dbe4667c834d3d2014485af0",
@@ -90,7 +90,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z",
+      "fetchedAt": "2026-12-04T14:51:59.194Z",
       "off": {
         "code": "3428272950064",
         "name": "Lait bio et engagé demi-écrémé stérilisé UHT",
@@ -120,7 +120,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "f497e35e48455f7a550df45978316509",
@@ -135,7 +135,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z",
+      "fetchedAt": "2026-12-04T14:51:59.194Z",
       "off": {
         "code": "8711000467138",
         "name": "Capsules",
@@ -165,7 +165,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z",
+      "fetchedAt": "2026-12-04T14:51:59.194Z",
       "off": {
         "code": "8000070200111",
         "name": "Café moulu Décaféiné intensité 6",
@@ -195,7 +195,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d6dbafe1e2c3cefb57765e68481a4ffe",
@@ -210,7 +210,22 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z",
+      "off": {
+        "code": "8711000488188",
+        "name": "Espresso Chocolat",
+        "quantity": "10 capsules (52 g)",
+        "nutriScore": null,
+        "ecoScore": null,
+        "novaGroup": 4,
+        "ingredients": "café moulu, arôme naturel",
+        "energyKcal": null,
+        "fat": null,
+        "saturatedFat": null,
+        "sugars": null,
+        "salt": null,
+        "proteins": null
+      }
     },
     {
       "id": "55fd0d6c3bd40a3bdc1f1a5638bd95a7",
@@ -225,7 +240,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "c7fc27de6ddfc2f5ad810f668850b396",
@@ -240,7 +255,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "4f5dd1d42746d7d36ffa5ba330a9f562",
@@ -255,7 +270,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "69c53ccbf22e8dec4679e185ba474487",
@@ -270,7 +285,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "0b01bf6c06789803c90a926d1afa4cd6",
@@ -285,7 +300,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "4e347436b9777fe8bfd458c45e3257c2",
@@ -300,7 +315,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "fb4d37c4cc455b2f405c94a52bead220",
@@ -315,7 +330,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "a3609f9c9df29fec3d49e1b2fbc003cf",
@@ -330,7 +345,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "05bfa08316ab773b4a034560ad54854a",
@@ -345,7 +360,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "10c40336303ae33b81dcff5a33ed820e",
@@ -360,7 +375,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "20b80a08783eafa2ed63b58003a4d17f",
@@ -375,7 +390,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "8aecebaa35ce5d21298daf8d5b961a4c",
@@ -390,7 +405,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d9bb08eba0d7bef18f320a7920c20b17",
@@ -405,7 +420,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "47e2013a7d0dd37fdf895faf69a12deb",
@@ -420,7 +435,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "58830c70683da714615585fd635f4e55",
@@ -435,7 +450,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "73fff2796b2380364955d8f314ae39fe",
@@ -450,7 +465,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "c5b0bbc0ccf4dcfd86a0bae6ef1b07da",
@@ -465,7 +480,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "e2c9f395366b78c63d545598e8f9a2c2",
@@ -480,7 +495,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1d4550f452639dbe0cb3f769e007bc87",
@@ -495,7 +510,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "12c0d28867c992a31f215fd17b021e5c",
@@ -510,7 +525,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "28813de91c0efd3555862706111fe5db",
@@ -525,7 +540,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d366064967d55a3b645d5ff90e0bf590",
@@ -540,7 +555,7 @@
       "validFrom": "2026-11-24",
       "validUntil": "2026-12-05",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "96dd3e1953b65fbf8d6e42bd0d358ce2",
@@ -555,7 +570,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "f6eb8126bbb8c6c317d0c8ad4aa259c2",
@@ -570,7 +585,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "dab2ffa13877ed84d760ce3637d23a58",
@@ -585,7 +600,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "83efc2863041ecff29ac1d9e8484a582",
@@ -600,7 +615,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "03340f40ba96dabf9f5b4af15bf833ef",
@@ -615,7 +630,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "5a6dd57c80a03ec848fd838254c0e38b",
@@ -630,7 +645,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "432f7cacb5907875a1ffea54e97d2664",
@@ -645,7 +660,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d74d225c7c01045a657305e4afce3878",
@@ -660,7 +675,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "13bf471f10f0349d086553549ab5fc3a",
@@ -675,7 +690,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "02e5c6f6b43298099d660a7a098553d6",
@@ -690,7 +705,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "2f7a1abdf9eca4bbc498ae6eb4f2a2d2",
@@ -705,7 +720,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "2c24641807114521db9cdc59a18e44f0",
@@ -720,7 +735,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "845f771b3f88a976108abdffeb4a12cb",
@@ -735,7 +750,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "77365209e7a35fc239ef10af49f5b142",
@@ -750,7 +765,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d993fea5cee51867436493400286f348",
@@ -765,7 +780,7 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "8c3502247d411f8f5b29f1525da73879",
@@ -780,7 +795,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "07bfdc66105964b3be6ca3ba1fff0ab0",
@@ -795,7 +810,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "da99fd017010d5354cbd1064d325eda0",
@@ -810,7 +825,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "b321eee2529a3d10494d3358cf1489cc",
@@ -825,7 +840,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "8fb286026c2376c143f1d3f3a14208ac",
@@ -840,7 +855,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "690a9162816fcf65cc983c41d848c1f8",
@@ -855,7 +870,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "e4d5217d30ce732e5bd4d34b20fb808b",
@@ -870,7 +885,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "324b5fc8505e0758222fb3ebf6078c6c",
@@ -885,7 +900,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1222167a2a351f159fa3c8604f988657",
@@ -900,7 +915,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "33f2ef77b1a4b24386016053190d9ad4",
@@ -915,7 +930,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "4777865e6bfe68f9b2921daf23bbf359",
@@ -930,7 +945,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "e14a2e043c406f5b756b7bacdc902f15",
@@ -945,7 +960,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1e05a4f87f8942b05ac6fffd907ae73b",
@@ -960,7 +975,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "09f9928ab70e757c73ff1d2fbba55eac",
@@ -975,7 +990,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "7d1122090d05344ebcfbb3b8768d51ed",
@@ -990,7 +1005,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-06",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "406423e86afc619f3166cd391412f045",
@@ -1005,7 +1020,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "b7a04e6a5281aabc45764cd9766673b6",
@@ -1020,7 +1035,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "ff1a0d7a23c800b1091de396eb1a87e0",
@@ -1035,7 +1050,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "96cac74e14511bdfe39f1c52008c791e",
@@ -1050,7 +1065,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "67a55304640e505309d1941961ef55a0",
@@ -1065,7 +1080,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d6ab7446383564a875a3340339af8b2f",
@@ -1080,7 +1095,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "fe5f34c86e758c20f27ca0fb53e87667",
@@ -1095,7 +1110,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "5b170d23e85efbec35cd493127972c7c",
@@ -1110,7 +1125,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "e9f616fc37a08fcff803c40a49a793f0",
@@ -1125,7 +1140,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d428bba35106fe8db020215effcc2719",
@@ -1140,7 +1155,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1e583d40f2c2a170b1238c421b466c63",
@@ -1155,7 +1170,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1d686ea31a426429b044bb96426dc3ae",
@@ -1170,7 +1185,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "06bc0fc2c2e2e3db96f5e1831cef617d",
@@ -1185,7 +1200,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "548b494e5583973e5bee0154a10ef096",
@@ -1200,7 +1215,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "28359c49c72dfd68daf0de8d7dbf8e4d",
@@ -1215,7 +1230,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "eacbe165caad0d4eb99f855550dc2f68",
@@ -1230,7 +1245,7 @@
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "ad11d8b59d953f685f51477cc27f70f6",
@@ -1245,7 +1260,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "f96c0098e6a207984de62da8e2d16edd",
@@ -1260,7 +1275,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "b827f786c2c403cd9a119e79057722be",
@@ -1275,7 +1290,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "9680ef63fd61e43730f0a3be3e66ec9a",
@@ -1290,7 +1305,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d5924f752ae4c1a3e5fd65c44b9e760d",
@@ -1305,7 +1320,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "7e5352b641cfcab37dc950d6efe2c7b8",
@@ -1320,7 +1335,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "6784a08b1ea8bfd303a24f790d79a620",
@@ -1335,7 +1350,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "7fe5dd91b1d66e6f40f1c64cdb65cfe6",
@@ -1350,7 +1365,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "4ba0e1824fffd96494304b8412b257c9",
@@ -1365,7 +1380,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "c8d3c1abade431194637bfc44f396208",
@@ -1380,7 +1395,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "f78398d43668e553f658ea35b61fd8de",
@@ -1395,7 +1410,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "ae7755cb4cd35ae8ed2a043193336680",
@@ -1410,7 +1425,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "4b0c2852315d3309f19a8b79b2df4f99",
@@ -1425,7 +1440,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "e710663a6e2002d88abed8ede064b5ae",
@@ -1440,7 +1455,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "ea77bcfe541f0b653fdbf280b64513d2",
@@ -1455,7 +1470,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "cfcc5e3e4f2720c741ec9cabb5614b33",
@@ -1470,7 +1485,7 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     }
   ],
   "locationLabel": "Paris 75003",
@@ -1485,7 +1500,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "e9d7488b5a8fe91ccf9b941daf462bcb",
@@ -1497,7 +1512,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "795bde1b0ff2ab0f167445235d2d7ce9",
@@ -1509,7 +1524,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "ead3d4a3113218d6eb116778b3f1978f",
@@ -1521,7 +1536,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "9023519a3d591e1acc8e7874cb1e12df",
@@ -1533,7 +1548,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "cc30453995373ce7c1d5621848533877",
@@ -1545,7 +1560,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "437767f671d4fce533a85a0a8f752d27",
@@ -1557,7 +1572,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1cc25e00b8d99313259cd45902c58579",
@@ -1569,7 +1584,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "09ed3c7c706f20647d9d03409285e0e7",
@@ -1581,7 +1596,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "72d891d7522be9a819f5f2048e93cda7",
@@ -1593,7 +1608,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "8b30c6743a323ba0591617537389a64b",
@@ -1605,7 +1620,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "fb7c1e8b9c76db204384aca4ac26e436",
@@ -1617,7 +1632,7 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "7178631309d98ccd1a3e6489e4c79849",
@@ -1629,7 +1644,7 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "7465e1de44d694dcd61ff239fc936338",
@@ -1641,7 +1656,7 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "b8df5516d60619977a12454b2f7c1bc2",
@@ -1653,7 +1668,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "8c65dba01463f97431db106142ef01dd",
@@ -1665,7 +1680,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "eac2f6d4fc8dacd46cee92b84f212be5",
@@ -1677,7 +1692,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "f97f5a5125573efa629d911d41de288d",
@@ -1689,7 +1704,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "dc46a42cc9398335f71ff6a4d050c213",
@@ -1701,7 +1716,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "58fddcb8975b563e36c8109bc928f854",
@@ -1712,7 +1727,7 @@
       "validUntil": "2026-12-06",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "12f64446d240214af67b286e42829ef3",
@@ -1723,7 +1738,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "e849311226c06969b31a62dd6f5d0320",
@@ -1734,7 +1749,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "a98fb703a532488123d78b8f0064bc26",
@@ -1745,7 +1760,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1c5ea5047a4eaa10b44ab0525a32e192",
@@ -1756,7 +1771,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "3080dfb740c083c93f558b920179d6d5",
@@ -1767,7 +1782,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "034777aa8246d61ab280a7f2ca1d3dd7",
@@ -1778,7 +1793,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d306177708a1fc4daf0bbe2950b7dfa9",
@@ -1789,7 +1804,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "1cc32a959f733c70a8cb7f4ea6d7051b",
@@ -1800,7 +1815,7 @@
       "validUntil": "2026-12-05",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "75b21e022ac86f8149d08c9c3ac4c5e6",
@@ -1811,7 +1826,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "694411a1b97a07df5f8853461d477b76",
@@ -1822,7 +1837,7 @@
       "validUntil": "2026-12-06",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "38629089b0a7ae924f6d4e022728f1fb",
@@ -1833,7 +1848,7 @@
       "validUntil": "2026-12-06",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "69b579d008ea4cc1ac0d45a6fa114c05",
@@ -1844,7 +1859,7 @@
       "validUntil": "2026-12-06",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "5c1c227d6ddcea70eb0b79e25ce8a755",
@@ -1856,7 +1871,7 @@
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "6cfd868b75b77e640b7c1043d79a837e",
@@ -1868,7 +1883,7 @@
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "4ce2951396aee571d7949161fe0dea05",
@@ -1879,7 +1894,7 @@
       "validUntil": "2026-12-09",
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "c8f052d6b1704e8f4c3ba984573d30cf",
@@ -1890,7 +1905,7 @@
       "validUntil": "2026-12-27",
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "9bba58d0f81511f6b50ceacf0286b196",
@@ -1902,7 +1917,7 @@
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "228fc7d86c85e72e6758a7042f7b28f4",
@@ -1914,7 +1929,7 @@
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "ccd8878baa65bd11c3961ad82aef13fe",
@@ -1926,7 +1941,7 @@
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "f8ef7c24dcb612364b78a92d07274d18",
@@ -1938,7 +1953,7 @@
       "source": "https://www.bonial.fr/Enseignes/Aldi",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "254aec2b7b0b1034e8889a8ced684220",
@@ -1950,7 +1965,7 @@
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "d19c2db7edf430831ea15eda720e838d",
@@ -1962,7 +1977,7 @@
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "f5a5584a8dbda20aca06365351340143",
@@ -1974,7 +1989,7 @@
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     },
     {
       "id": "b8a76af7dabdf450b46480c3a300a219",
@@ -1986,7 +2001,7 @@
       "source": "https://www.bonial.fr/Enseignes/Grand-Frais",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-04T14:47:13.232Z"
+      "fetchedAt": "2026-12-04T14:51:59.194Z"
     }
   ],
   "stores": [
@@ -2058,7 +2073,7 @@
       "name": "Biocoop",
       "officialUrl": "https://www.biocoop.fr/",
       "status": "unavailable",
-      "message": "Source indisponible (HTTP 503)"
+      "message": "Aucun catalogue extrait"
     },
     {
       "storeId": "grandfrais",

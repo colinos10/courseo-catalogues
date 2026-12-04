@@ -90,5 +90,35 @@
  "l or barista capsules de cafe xxl": {
   "off": null,
   "checkedAt": 1796395633239
+ },
+ "l or espresso concentrate": {
+  "off": {
+   "code": "8711000488188",
+   "name": "Espresso Chocolat",
+   "quantity": "10 capsules (52 g)",
+   "nutriScore": null,
+   "ecoScore": null,
+   "novaGroup": 4,
+   "ingredients": "café moulu, arôme naturel",
+   "energyKcal": null,
+   "fat": null,
+   "saturatedFat": null,
+   "sugars": null,
+   "salt": null,
+   "proteins": null
+  },
+  "checkedAt": 1796395922241
+ },
+ "carrefour extra sur toutes les capsules de cafe compatibles dolce gusto": {
+  "off": null,
+  "checkedAt": 1796395922241
+ },
+ "philips machine a cafe senseo vibe": {
+  "off": null,
+  "checkedAt": 1796395922241
+ },
+ "melitta sur tous les filtres a cafe": {
+  "off": null,
+  "checkedAt": 1796395922241
  }
 }
