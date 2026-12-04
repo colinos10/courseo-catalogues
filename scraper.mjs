@@ -243,6 +243,9 @@ export async function main() {
     await saveCache(cachePath,cache);
   }
   const temporary=output+'.tmp';await writeFile(temporary,JSON.stringify(feed,null,2)+'\n');await rename(temporary,output);
-  console.log(JSON.stringify({catalogues:feed.catalogues.length,offers:feed.offers.length,openFoodFacts:off,withNutriScore:feed.offers.filter(o=>o.off?.nutriScore).length,offersPerStore:Object.fromEntries(stores.map(s=>[s.id,feed.offers.filter(o=>o.storeId===s.id).length])),stores:feed.stores.map(s=>({store:s.storeId,status:s.status,message:s.message}))},null,2));
+  // Magasins autour du point (OpenStreetMap), une fois par semaine au plus
+  const {updateStores}=await import('./stores.mjs');
+  const magasins=await updateStores({lat:Number(process.env.LATITUDE??'48.8558'),lng:Number(process.env.LONGITUDE??'2.3494'),radius:Number(process.env.STORES_RADIUS??2500),label:[process.env.CITY??'Paris',process.env.POSTAL_CODE??'75003'].join(' ')});
+  console.log(JSON.stringify({magasins,catalogues:feed.catalogues.length,offers:feed.offers.length,openFoodFacts:off,withNutriScore:feed.offers.filter(o=>o.off?.nutriScore).length,offersPerStore:Object.fromEntries(stores.map(s=>[s.id,feed.offers.filter(o=>o.storeId===s.id).length])),stores:feed.stores.map(s=>({store:s.storeId,status:s.status,message:s.message}))},null,2));
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) await main();
