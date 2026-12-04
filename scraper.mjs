@@ -35,6 +35,20 @@ function entry(store,title,url,from,to,source) {
   return {id:createHash('sha256').update(store+'|'+url).digest('hex').slice(0,32),storeId:store,title:clean(title).slice(0,150)||'Catalogue',url,validFrom:date(from),validUntil:date(to),source,stale:false};
 }
 
+/**
+ * "Du 01/12 au 13/12/2026" or "Du 03/12 au 09/12" (no year, as on Lidl) -> ISO dates.
+ * Without a year, the end date is the next occurrence within six months of `now`.
+ */
+export function periodFromTitle(title,now=new Date()) {
+  const m=String(title).match(/du\s+(\d{2})\/(\d{2})\s+au\s+(\d{2})\/(\d{2})(?:\/(\d{4}))?/i);
+  if(!m) return [null,null];
+  const [,d1,m1,d2,m2,y]=m;
+  let toYear=y?Number(y):now.getUTCFullYear();
+  if(!y && Number(m2)<now.getUTCMonth()+1-6) toYear+=1;
+  const fromYear=Number(m1)>Number(m2)?toYear-1:toYear;
+  return [`${fromYear}-${m1}-${d1}`,`${toYear}-${m2}-${d2}`];
+}
+
 /** Parse data as JSON/HTML only. No eval, browser scripts or synthetic products. */
 export function parseDocument(html,url,forcedStore=null) {
   const result=[];
@@ -74,9 +88,7 @@ export function parseDocument(html,url,forcedStore=null) {
     if(forcedStore==='auchan' && !/\/catalogue\/\d+-[a-z0-9]+/i.test(link.pathname) && !/\.pdf$/i.test(link.pathname)) continue;
     const title=clean(match[2]);
     const id=forcedStore??storeId(title);
-    const dates=title.match(/du\s+(\d{2})\/(\d{2})\s+au\s+(\d{2})\/(\d{2})\/(\d{4})/i);
-    const from=dates?`${Number(dates[2])>Number(dates[4])?Number(dates[5])-1:dates[5]}-${dates[2]}-${dates[1]}`:null;
-    const to=dates?`${dates[5]}-${dates[4]}-${dates[3]}`:null;
+    const [from,to]=periodFromTitle(title);
     const item=entry(id,title||`Catalogue ${id}`,link.href,from,to,url);
     if(item) result.push(item);
   }
@@ -89,7 +101,7 @@ export function mergeFeed(results,previous=[],now=new Date()) {
   const status=[];
   for(const store of stores) {
     const candidates=results.flatMap(r=>r.items??[]).filter(x=>x.storeId===store.id&&allowed(x.url)&&(!x.validUntil||x.validUntil>=today)&&(!x.validFrom||x.validFrom<=today));
-    const fresh=[...new Map(candidates.map(x=>[x.id,x])).values()];
+    const fresh=[...new Map(candidates.map(x=>[[x.storeId,x.title.toLowerCase(),x.validFrom,x.validUntil].join('|'),x])).values()];
     const old=previous.filter(x=>x.storeId===store.id&&!String(x.id).startsWith('demo')&&allowed(x.url)&&x.fetchedAt&&Date.parse(x.fetchedAt)>=now.getTime()-14*86400000&&(!x.validUntil||x.validUntil>=today));
     const selected=fresh.length?fresh.map(x=>({...x,fetchedAt:now.toISOString(),stale:false})):old.map(x=>({...x,stale:true}));
     catalogues.push(...selected);

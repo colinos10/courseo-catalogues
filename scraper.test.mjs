@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {parseDocument,mergeFeed,allowed,storeId} from './scraper.mjs';
+import {parseDocument,mergeFeed,allowed,storeId,periodFromTitle} from './scraper.mjs';
 test('recognises brands including accents',()=>{
   assert.equal(storeId('Intermarché'), 'intermarche');assert.equal(storeId('E.Leclerc'),'leclerc');assert.equal(storeId('Magasins U'),'superu');assert.equal(storeId('Inconnu'),null);
 });
@@ -27,7 +27,7 @@ test('retains recent last known links while marking them stale',()=>{
 });
 test('parses the current Lidl leaflet link structure',()=>{
   const result=parseDocument('<a class="flyer" href="https://www.lidl.fr/l/catalogue-de-la-semaine/du-29-10-au-04-11-les-promos-de-la-semaine/ar/0?lf=HHZ">Du 29/10 au 04/11 Les promos de la semaine</a>','https://www.lidl.fr/c/catalogues-en-ligne/s10017753','lidl');
-  assert.equal(result.length,1);assert.equal(result[0].storeId,'lidl');assert.equal(result[0].validUntil,null);
+  assert.equal(result.length,1);assert.equal(result[0].storeId,'lidl');assert.match(result[0].validUntil,/^\d{4}-11-04$/);
 });
 test('Auchan categories are excluded and explicit dates are extracted',()=>{
  const result=parseDocument('<a href="/catalogue/hypermarche">Hypermarch&#xE9;s</a><a href="/catalogue/4025-Ml0oKsnG">Parapharmacie, beaut&#xE9; Du 27/10 au 29/11/2026</a>','https://www.auchan.fr/catalogue/','auchan');
@@ -37,4 +37,16 @@ test('Bonial publisher brochures retain identity and use French local dates',()=
  const html='<script id="__NEXT_DATA__">'+JSON.stringify({props:{pageProps:{pageInformation:{brochures:{publisher:[{type:'BROCHURE',contentId:'abc',title:'Carrefour semaine',publisher:{name:'Carrefour'},validFrom:'2026-10-26T23:00:00.000+0000',validUntil:'2026-11-09T22:55:00.000+0000'}]}}}}})+'</script>';
  const result=parseDocument(html,'https://www.bonial.fr/Enseignes/Carrefour','carrefour');
  assert.equal(result.length,1);assert.equal(result[0].validFrom,'2026-10-27');assert.equal(result[0].linkType,'sourcePage');assert.equal(result[0].url,'https://www.bonial.fr/Enseignes/Carrefour');
+});
+test('reads Lidl dates without a year, across the new year',()=>{
+  const dec=new Date('2026-12-04T12:00:00Z');
+  assert.deepEqual(periodFromTitle('Du 03/12 au 09/12 Les promos',dec),['2026-12-03','2026-12-09']);
+  assert.deepEqual(periodFromTitle('Du 29/12 au 04/01 Les promos',dec),['2026-12-29','2027-01-04']);
+  assert.deepEqual(periodFromTitle('Sans date',dec),[null,null]);
+});
+test('identical brochures are listed once',()=>{
+  const now=new Date('2026-12-04T12:00:00Z');
+  const item=(id)=>({id,storeId:'carrefour',title:'Prêt pour un Noël magique ?',url:'https://www.bonial.fr/Enseignes/Carrefour',validFrom:'2026-12-01',validUntil:'2026-12-24'});
+  const feed=mergeFeed([{items:[item('a'),item('b'),item('c')]}],[],now);
+  assert.equal(feed.catalogues.length,1);
 });
