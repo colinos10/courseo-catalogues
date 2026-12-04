@@ -28,20 +28,10 @@ jobs:
       - name: Récupérer les catalogues (scraper.mjs)
         run: npm run update
         env:
-          DEBUG_DUMP: '1'
           CITY: ${{ vars.CITY || 'Paris' }}
           POSTAL_CODE: ${{ vars.POSTAL_CODE || '75003' }}
           LATITUDE: ${{ vars.LATITUDE || '48.8558' }}
           LONGITUDE: ${{ vars.LONGITUDE || '2.3494' }}
-
-      - name: Garder une copie de la page Bonial Carrefour (diagnostic)
-        if: always()   # même si l'étape précédente a été interrompue, on garde ce qui a été fait
-        uses: actions/upload-artifact@v4
-        with:
-          name: page-bonial
-          path: debug/
-          if-no-files-found: ignore
-          retention-days: 3
 
       - name: Enregistrer les modifications sur GitHub
         if: always()   # même si l'étape précédente a été interrompue, on garde ce qui a été fait
