@@ -12,6 +12,7 @@ test('OpenStreetMap brands map to the app store ids',()=>{
   assert.equal(osmStoreId({brand:'Franprix'}),'franprix');
   assert.equal(osmStoreId({brand:'G20',name:'G20 Rambuteau'}),'g20');
   assert.equal(osmStoreId({name:'Supermarchés G20'}),'g20');
+  assert.equal(osmStoreId({brand:'Picard',name:'Picard',shop:'frozen_food'}),'picard');
   assert.equal(osmStoreId({name:'Épicerie du coin'}),null);
 });
 test('nodes and buildings (ways) are both read, unknown brands dropped',()=>{
@@ -26,6 +27,7 @@ test('nodes and buildings (ways) are both read, unknown brands dropped',()=>{
   assert.equal(stores[1].openingHours,'Mo-Sa 08:00-21:00; Su 09:00-13:00');
   assert.equal(stores[0].id,'way/2');assert.equal(stores[0].lat,48.861);
   assert.match(overpassQuery(48.85,2.35,2500),/around:2500,48.85,2.35/);
+  assert.match(overpassQuery(48.85,2.35,2500),/frozen_food/);
 });
 test('the store list is refreshed at most once a week, and never replaced by an empty answer',async()=>{
   const dir=await mkdtemp(join(tmpdir(),'stores-'));const path=join(dir,'magasins.json');

@@ -19,7 +19,7 @@ test('keeps direct PDFs and ignores generic catalogue links',()=>{
 test('errors never generate demonstration prices or resurrect expired brochures',()=>{
   const now=new Date('2026-10-29T12:00:00Z');
   const old=[{id:'demo_carrefour',storeId:'carrefour',url:'https://www.carrefour.fr/catalogues'},{id:'old',storeId:'lidl',url:'https://www.lidl.fr/a.pdf',validUntil:'2026-10-28',fetchedAt:now.toISOString()}];
-  const feed=mergeFeed([],old,now);assert.equal(feed.catalogues.length,0);assert.equal(feed.stores.length,12);assert.equal(feed.offers.length,0);assert.equal(feed.stores.every(s=>s.status==='unavailable'),true);
+  const feed=mergeFeed([],old,now);assert.equal(feed.catalogues.length,0);assert.equal(feed.stores.length,13);assert.equal(feed.offers.length,0);assert.equal(feed.stores.every(s=>s.status==='unavailable'),true);
 });
 test('retains recent last known links while marking them stale',()=>{
   const old=[{id:'old',storeId:'lidl',url:'https://www.lidl.fr/a.pdf',validUntil:'2026-11-02',fetchedAt:'2026-10-28T12:00:00Z'}];

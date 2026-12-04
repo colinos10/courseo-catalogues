@@ -15,6 +15,8 @@ export const stores = [
   ['grandfrais','Grand Frais','https://www.grandfrais.com/'],
   // G20 : pas de catalogue sur un site officiel exploitable ; on passe par la page de l'enseigne sur Bonial
   ['g20','G20','https://www.bonial.fr/Enseignes/Supermarches-G20'],
+  // Picard (surgelés) : catalogues et promos via sa page Bonial
+  ['picard','Picard','https://www.bonial.fr/Enseignes/Picard'],
 ].map(([id,name,url])=>({id,name,url}));
 export const clean=s=>String(s??'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#(?:x([0-9a-f]+)|(\d+));/gi,(_,hex,decimal)=>{const n=parseInt(hex??decimal,hex?16:10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):'';}).replace(/\s+/g,' ').trim();
 

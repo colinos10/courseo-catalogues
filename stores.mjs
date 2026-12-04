@@ -29,12 +29,12 @@ export function osmStoreId(tags = {}) {
   return null;
 }
 
-/** Requête Overpass : supermarchés et supérettes dans un rayon (mètres) autour du point. */
+/** Requête Overpass : supermarchés, supérettes et magasins de surgelés (Picard) dans un rayon (mètres) autour du point. */
 export function overpassQuery(lat, lng, radius) {
   return `[out:json][timeout:60];
 (
-  node["shop"~"^(supermarket|convenience)$"](around:${radius},${lat},${lng});
-  way["shop"~"^(supermarket|convenience)$"](around:${radius},${lat},${lng});
+  node["shop"~"^(supermarket|convenience|frozen_food)$"](around:${radius},${lat},${lng});
+  way["shop"~"^(supermarket|convenience|frozen_food)$"](around:${radius},${lat},${lng});
 );
 out center tags;`;
 }
