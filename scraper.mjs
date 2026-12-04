@@ -95,6 +95,71 @@ export function parseDocument(html,url,forcedStore=null) {
   return [...new Map(result.map(x=>[x.id,x])).values()];
 }
 
+// ───────────── OFFRES PRODUIT (pages Bonial des enseignes) ─────────────
+const toPrice=v=>{
+  if(v==null) return null;
+  if(typeof v==='number') return v>0&&v<10000?Math.round(v*100)/100:null;
+  if(typeof v==='string'){const m=v.replace(/\s/g,'').match(/(\d+)[.,](\d{1,2})|^(\d+)€?$/);if(!m)return null;const n=m[3]?Number(m[3]):Number(m[1]+'.'+m[2].padEnd(2,'0'));return n>0&&n<10000?n:null;}
+  if(typeof v==='object') return toPrice(v.value??v.amount??v.price??v.current??v.min);
+  return null;
+};
+const httpsImage=v=>{
+  const raw=typeof v==='string'?v:v&&typeof v==='object'?(v.url??v.src??v.large??v.medium??v.small):null;
+  if(!raw||typeof raw!=='string') return null;
+  try{const u=new URL(raw.startsWith('//')?'https:'+raw:raw);return u.protocol==='https:'?u.href:null;}catch{return null;}
+};
+function offerEntry(store,{name,brand,price,oldPrice,unitPrice,image,validFrom,validUntil},source){
+  name=clean(name).slice(0,160);
+  if(!store||!name||price==null) return null;
+  const original=oldPrice!=null&&oldPrice>price?oldPrice:null;
+  return {
+    id:createHash('sha256').update([store,name.toLowerCase(),price].join('|')).digest('hex').slice(0,32),
+    storeId:store,name,brand:clean(brand).slice(0,80)||null,
+    price,originalPrice:original,unitPrice:clean(unitPrice).slice(0,40)||null,
+    imageUrl:httpsImage(image),validFrom:date(validFrom),validUntil:date(validUntil),source
+  };
+}
+
+/** Offres produit d'une page : objets JSON qui ont un nom ET un prix, puis texte alt "Promo X à 8,99 € dans le catalogue Y". */
+export function parseOffers(html,url,forcedStore=null) {
+  const out=[];
+  for(const match of html.matchAll(/<script\b[^>]*\bid=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+    let data; try { data=JSON.parse(match[1]); } catch { continue; }
+    let visited=0;
+    (function walk(o,depth=0){
+      if(!o||typeof o!=='object'||depth>25||++visited>40000) return;
+      if(!Array.isArray(o) && o.type!=='BROCHURE') {
+        const name=o.productName??o.name??o.title??o.product?.name;
+        const price=toPrice(o.price??o.prices?.price??o.priceData?.price??o.deal?.price??o.salesPrice??o.currentPrice);
+        if(typeof name==='string' && price!=null) {
+          const store=storeId(o.publisher?.name??o.publisherName??o.retailerName??o.retailer?.name??'')??forcedStore;
+          const item=offerEntry(store,{
+            name,brand:o.brand?.name??o.brandName??o.brand,price,
+            oldPrice:toPrice(o.oldPrice??o.originalPrice??o.regularPrice??o.referencePrice??o.priceBefore??o.strikePrice??o.prices?.oldPrice??o.priceData?.oldPrice??o.deal?.oldPrice),
+            unitPrice:o.unitPrice??o.basePrice??o.prices?.unitPrice,
+            image:o.image??o.imageUrl??o.images?.[0]??o.product?.image,
+            validFrom:o.validFrom??o.startDate,validUntil:o.validUntil??o.validTo??o.endDate
+          },url);
+          if(item) out.push(item);
+        }
+      }
+      for(const child of Object.values(o)) walk(child,depth+1);
+    })(data);
+  }
+  if(!out.length) {
+    for(const m of html.matchAll(/<img\b[^>]*>/gi)) {
+      const tag=m[0];
+      const alt=clean((tag.match(/\balt\s*=\s*"([^"]*)"/i)??[])[1]);
+      const a=alt.match(/^Promo\s+(.+?)\s+à\s+([\d\s.,]+)\s*€\s+dans le catalogue\s+(.+)$/i);
+      if(!a) continue;
+      const src=(tag.match(/\b(?:data-src|src)\s*=\s*"([^"]+)"/i)??[])[1];
+      const item=offerEntry(storeId(a[3])??forcedStore,{name:a[1],price:toPrice(a[2]),image:src},url);
+      if(item) out.push(item);
+    }
+  }
+  return [...new Map(out.map(x=>[x.id,x])).values()];
+}
+
 export function mergeFeed(results,previous=[],now=new Date()) {
   const today=now.toISOString().slice(0,10);
   const catalogues=[];
@@ -107,7 +172,12 @@ export function mergeFeed(results,previous=[],now=new Date()) {
     catalogues.push(...selected);
     status.push({storeId:store.id,name:store.name,officialUrl:store.url,status:fresh.length?'ok':selected.length?'stale':'unavailable',message:fresh.length?'Catalogues récupérés':results.find(r=>r.storeId===store.id)?.error??(selected.length?'Dernière récupération conservée':'Aucun catalogue extrait')});
   }
-  return {schemaVersion:1,generatedAt:now.toISOString(),locationLabel:`${process.env.CITY??'Paris'} ${process.env.POSTAL_CODE??'75003'}`,catalogues,stores:status};
+  const offers=[];
+  for(const store of stores) {
+    const list=results.flatMap(r=>r.offers??[]).filter(x=>x.storeId===store.id&&(!x.validUntil||x.validUntil>=today));
+    offers.push(...[...new Map(list.map(x=>[x.id,x])).values()].slice(0,60).map(x=>({...x,fetchedAt:now.toISOString()})));
+  }
+  return {schemaVersion:2,generatedAt:now.toISOString(),offers,locationLabel:`${process.env.CITY??'Paris'} ${process.env.POSTAL_CODE??'75003'}`,catalogues,stores:status};
 }
 
 async function fetchDocument(url,storeId=null) {
@@ -117,7 +187,14 @@ async function fetchDocument(url,storeId=null) {
     if(!allowed(response.url)) return {storeId,items:[],error:'Redirection vers une source non autorisée'};
     let bytes=0;const chunks=[];
     for await(const chunk of response.body) { bytes+=chunk.byteLength;if(bytes>3_000_000) throw new Error('Page trop volumineuse');chunks.push(chunk); }
-    return {storeId,items:parseDocument(Buffer.concat(chunks).toString('utf8'),response.url,storeId)};
+    const html=Buffer.concat(chunks).toString('utf8');
+    const offers=new URL(response.url).hostname.endsWith('bonial.fr')?parseOffers(html,response.url,storeId):[];
+    if(process.env.DEBUG_DUMP && storeId==='carrefour' && response.url.includes('bonial.fr/Enseignes')) {
+      const { mkdir } = await import('node:fs/promises');
+      await mkdir('debug',{recursive:true});
+      await writeFile('debug/bonial-carrefour.html',html);
+    }
+    return {storeId,items:parseDocument(html,response.url,storeId),offers};
   } catch { return {storeId,items:[],error:'Source indisponible ou délai dépassé'}; }
 }
 export async function main() {
@@ -132,6 +209,6 @@ export async function main() {
   for(let i=0;i<sources.length;i+=3) results.push(...await Promise.all(sources.slice(i,i+3).map(s=>fetchDocument(s.url,s.id))));
   const feed=mergeFeed(results,previous);
   const temporary=output+'.tmp';await writeFile(temporary,JSON.stringify(feed,null,2)+'\n');await rename(temporary,output);
-  console.log(JSON.stringify({catalogues:feed.catalogues.length,stores:feed.stores.map(s=>({store:s.storeId,status:s.status,message:s.message}))},null,2));
+  console.log(JSON.stringify({catalogues:feed.catalogues.length,offers:feed.offers.length,offersPerStore:Object.fromEntries(stores.map(s=>[s.id,feed.offers.filter(o=>o.storeId===s.id).length])),stores:feed.stores.map(s=>({store:s.storeId,status:s.status,message:s.message}))},null,2));
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) await main();

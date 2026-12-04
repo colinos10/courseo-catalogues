@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {parseDocument,mergeFeed,allowed,storeId,periodFromTitle} from './scraper.mjs';
+import {parseDocument,mergeFeed,allowed,storeId,periodFromTitle,parseOffers} from './scraper.mjs';
 test('recognises brands including accents',()=>{
   assert.equal(storeId('Intermarché'), 'intermarche');assert.equal(storeId('E.Leclerc'),'leclerc');assert.equal(storeId('Magasins U'),'superu');assert.equal(storeId('Inconnu'),null);
 });
@@ -19,7 +19,7 @@ test('keeps direct PDFs and ignores generic catalogue links',()=>{
 test('errors never generate demonstration prices or resurrect expired brochures',()=>{
   const now=new Date('2026-10-29T12:00:00Z');
   const old=[{id:'demo_carrefour',storeId:'carrefour',url:'https://www.carrefour.fr/catalogues'},{id:'old',storeId:'lidl',url:'https://www.lidl.fr/a.pdf',validUntil:'2026-10-28',fetchedAt:now.toISOString()}];
-  const feed=mergeFeed([],old,now);assert.equal(feed.catalogues.length,0);assert.equal(feed.stores.length,11);assert.equal(feed.stores.every(s=>s.status==='unavailable'),true);
+  const feed=mergeFeed([],old,now);assert.equal(feed.catalogues.length,0);assert.equal(feed.stores.length,11);assert.equal(feed.offers.length,0);assert.equal(feed.stores.every(s=>s.status==='unavailable'),true);
 });
 test('retains recent last known links while marking them stale',()=>{
   const old=[{id:'old',storeId:'lidl',url:'https://www.lidl.fr/a.pdf',validUntil:'2026-11-02',fetchedAt:'2026-10-28T12:00:00Z'}];
@@ -49,4 +49,25 @@ test('identical brochures are listed once',()=>{
   const item=(id)=>({id,storeId:'carrefour',title:'Prêt pour un Noël magique ?',url:'https://www.bonial.fr/Enseignes/Carrefour',validFrom:'2026-12-01',validUntil:'2026-12-24'});
   const feed=mergeFeed([{items:[item('a'),item('b'),item('c')]}],[],now);
   assert.equal(feed.catalogues.length,1);
+});
+test('reads product offers from Bonial JSON, never brochures',()=>{
+  const html='<script id="__NEXT_DATA__">'+JSON.stringify({props:{pageProps:{offers:[
+    {name:'Bloc de Foie Gras de Canard',brand:{name:'DELPEYRAT'},price:{value:17.48},oldPrice:26.49,image:{url:'https://cdn.example.net/a.jpg'},publisher:{name:'Carrefour'},validUntil:'2026-12-14T22:00:00Z'},
+    {type:'BROCHURE',title:'Catalogue',price:3}
+  ]}}})+'</script>';
+  const offers=parseOffers(html,'https://www.bonial.fr/Enseignes/Carrefour','carrefour');
+  assert.equal(offers.length,1);
+  assert.equal(offers[0].storeId,'carrefour');assert.equal(offers[0].price,17.48);assert.equal(offers[0].originalPrice,26.49);
+  assert.equal(offers[0].brand,'DELPEYRAT');assert.equal(offers[0].imageUrl,'https://cdn.example.net/a.jpg');assert.equal(offers[0].validUntil,'2026-12-14');
+});
+test('falls back to image alt text "Promo X à 8,99 € dans le catalogue Y"',()=>{
+  const html='<img src="https://cdn.example.net/boots.jpg" alt="Promo Boots femme à 8,99 € dans le catalogue Carrefour">';
+  const offers=parseOffers(html,'https://www.bonial.fr/Enseignes/Carrefour','carrefour');
+  assert.equal(offers.length,1);assert.equal(offers[0].name,'Boots femme');assert.equal(offers[0].price,8.99);assert.equal(offers[0].originalPrice,null);
+});
+test('expired offers are dropped and the feed keeps them per store',()=>{
+  const now=new Date('2026-12-04T12:00:00Z');
+  const o=(id,until)=>({id,storeId:'lidl',name:'X'+id,price:1,validUntil:until});
+  const feed=mergeFeed([{items:[],offers:[o('a','2026-12-03'),o('b','2026-12-10'),o('c',null)]}],[],now);
+  assert.deepEqual(feed.offers.map(x=>x.id),['b','c']);
 });
