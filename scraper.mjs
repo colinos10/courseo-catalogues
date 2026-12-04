@@ -233,7 +233,16 @@ export async function main() {
   // At most three public pages at once. Never retry a denied request or bypass a block.
   for(let i=0;i<sources.length;i+=3) results.push(...await Promise.all(sources.slice(i,i+3).map(s=>fetchDocument(s.url,s.id))));
   const feed=mergeFeed(results,previous);
+  // Infos Open Food Facts (Nutri-Score...) ajoutées une fois ici, au lieu d'être cherchées par chaque téléphone
+  let off=null;
+  if(process.env.OFF!=='0' && feed.offers.length) {
+    const {enrichOffers,loadCache,saveCache,politeClient}=await import('./off.mjs');
+    const cachePath=process.env.OFF_CACHE??'off-cache.json';
+    const cache=await loadCache(cachePath);
+    off=await enrichOffers(feed.offers,cache,{get:politeClient(),budget:Number(process.env.OFF_BUDGET??80)});
+    await saveCache(cachePath,cache);
+  }
   const temporary=output+'.tmp';await writeFile(temporary,JSON.stringify(feed,null,2)+'\n');await rename(temporary,output);
-  console.log(JSON.stringify({catalogues:feed.catalogues.length,offers:feed.offers.length,offersPerStore:Object.fromEntries(stores.map(s=>[s.id,feed.offers.filter(o=>o.storeId===s.id).length])),stores:feed.stores.map(s=>({store:s.storeId,status:s.status,message:s.message}))},null,2));
+  console.log(JSON.stringify({catalogues:feed.catalogues.length,offers:feed.offers.length,openFoodFacts:off,withNutriScore:feed.offers.filter(o=>o.off?.nutriScore).length,offersPerStore:Object.fromEntries(stores.map(s=>[s.id,feed.offers.filter(o=>o.storeId===s.id).length])),stores:feed.stores.map(s=>({store:s.storeId,status:s.status,message:s.message}))},null,2));
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) await main();
