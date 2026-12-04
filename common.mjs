@@ -13,6 +13,8 @@ export const stores = [
   ['franprix','Franprix','https://www.franprix.fr/'],
   ['biocoop','Biocoop','https://www.biocoop.fr/'],
   ['grandfrais','Grand Frais','https://www.grandfrais.com/'],
+  // G20 : pas de catalogue sur un site officiel exploitable ; on passe par la page de l'enseigne sur Bonial
+  ['g20','G20','https://www.bonial.fr/Enseignes/Supermarches-G20'],
 ].map(([id,name,url])=>({id,name,url}));
 export const clean=s=>String(s??'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#(?:x([0-9a-f]+)|(\d+));/gi,(_,hex,decimal)=>{const n=parseInt(hex??decimal,hex?16:10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):'';}).replace(/\s+/g,' ').trim();
 

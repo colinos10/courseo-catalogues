@@ -10,6 +10,8 @@ test('OpenStreetMap brands map to the app store ids',()=>{
   assert.equal(osmStoreId({brand:'U Express'}),'superu');
   assert.equal(osmStoreId({name:'My Auchan'}),'auchan');
   assert.equal(osmStoreId({brand:'Franprix'}),'franprix');
+  assert.equal(osmStoreId({brand:'G20',name:'G20 Rambuteau'}),'g20');
+  assert.equal(osmStoreId({name:'Supermarchés G20'}),'g20');
   assert.equal(osmStoreId({name:'Épicerie du coin'}),null);
 });
 test('nodes and buildings (ways) are both read, unknown brands dropped',()=>{
