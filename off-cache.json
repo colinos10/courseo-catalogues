@@ -120,5 +120,23 @@
  "melitta sur tous les filtres a cafe": {
   "off": null,
   "checkedAt": 1796395922241
+ },
+ "meo cafe en grains": {
+  "off": {
+   "code": "3261341025702",
+   "name": "Café en grains décaféiné",
+   "quantity": "250g",
+   "nutriScore": null,
+   "ecoScore": null,
+   "novaGroup": 1,
+   "ingredients": "Café en grains",
+   "energyKcal": null,
+   "fat": null,
+   "saturatedFat": null,
+   "sugars": null,
+   "salt": null,
+   "proteins": null
+  },
+  "checkedAt": 1796561203715
  }
 }
