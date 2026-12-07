@@ -9,6 +9,11 @@ on:
 permissions:
   contents: write # Autorise le robot à enregistrer catalogues.json
 
+# Jamais deux mises à jour en même temps (lancement manuel pendant le passage automatique)
+concurrency:
+  group: catalogues
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -43,4 +48,6 @@ jobs:
             if [ -f "$f" ]; then git add "$f"; fi
           done
           git commit -m "Mise à jour automatique des catalogues" || exit 0
+          # Si tu as modifié le dépôt pendant que le robot tournait, on récupère tes changements avant d'envoyer
+          git pull --rebase --autostash || true
           git push
