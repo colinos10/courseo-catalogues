@@ -138,5 +138,41 @@
    "proteins": null
   },
   "checkedAt": 1796561203715
+ },
+ "l or cafe en grains": {
+  "off": {
+   "code": "0871100089890",
+   "name": "Café en Grains Sélection 100% Arabica Intensité 7",
+   "quantity": null,
+   "nutriScore": null,
+   "ecoScore": null,
+   "novaGroup": null,
+   "ingredients": null,
+   "energyKcal": null,
+   "fat": null,
+   "saturatedFat": null,
+   "sugars": null,
+   "salt": null,
+   "proteins": null
+  },
+  "checkedAt": 1796653763553
+ },
+ "carte noire cafe en grains": {
+  "off": {
+   "code": "8000070200586",
+   "name": "Café en grains Espresso 9 Carte Noire",
+   "quantity": "500 g",
+   "nutriScore": null,
+   "ecoScore": null,
+   "novaGroup": null,
+   "ingredients": null,
+   "energyKcal": null,
+   "fat": null,
+   "saturatedFat": null,
+   "sugars": null,
+   "salt": null,
+   "proteins": null
+  },
+  "checkedAt": 1796653763553
  }
 }
