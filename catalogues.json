@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T15:02:52.866Z",
+  "generatedAt": "2026-12-09T17:32:02.782Z",
   "offers": [
     {
       "id": "2cd8ffeb1954e98f655be7b18b4a09a5",
@@ -16,7 +16,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": "Offre réservée aux porteurs de Carte fidélité",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "61860753b0859e8bab771ff27dfbdad9",
@@ -32,7 +32,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z",
+      "fetchedAt": "2026-12-09T17:32:02.782Z",
       "off": {
         "code": "3033610020547",
         "name": "Bloc de foie gras de canard du sud ouest",
@@ -63,7 +63,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "571bd605974cd8e592516ffe5999c60a",
@@ -79,7 +79,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "12f552d5dbe4667c834d3d2014485af0",
@@ -95,7 +95,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z",
+      "fetchedAt": "2026-12-09T17:32:02.782Z",
       "off": {
         "code": "3428272950064",
         "name": "Lait bio et engagé demi-écrémé stérilisé UHT",
@@ -126,7 +126,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "f497e35e48455f7a550df45978316509",
@@ -142,7 +142,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z",
+      "fetchedAt": "2026-12-09T17:32:02.782Z",
       "off": {
         "code": "8711000467138",
         "name": "Capsules",
@@ -173,7 +173,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z",
+      "fetchedAt": "2026-12-09T17:32:02.782Z",
       "off": {
         "code": "8000070200111",
         "name": "Café moulu Décaféiné intensité 6",
@@ -204,7 +204,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "d6dbafe1e2c3cefb57765e68481a4ffe",
@@ -220,7 +220,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z",
+      "fetchedAt": "2026-12-09T17:32:02.782Z",
       "off": {
         "code": "8711000488188",
         "name": "Espresso Chocolat",
@@ -251,7 +251,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "c7fc27de6ddfc2f5ad810f668850b396",
@@ -267,7 +267,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4f5dd1d42746d7d36ffa5ba330a9f562",
@@ -283,7 +283,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "69c53ccbf22e8dec4679e185ba474487",
@@ -299,7 +299,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z",
+      "fetchedAt": "2026-12-09T17:32:02.782Z",
       "off": {
         "code": "0871100089890",
         "name": "Café en Grains Sélection 100% Arabica Intensité 7",
@@ -330,7 +330,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4e347436b9777fe8bfd458c45e3257c2",
@@ -346,7 +346,7 @@
       "validUntil": "2026-12-21",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z",
+      "fetchedAt": "2026-12-09T17:32:02.782Z",
       "off": {
         "code": "8000070200586",
         "name": "Café en grains Espresso 9 Carte Noire",
@@ -377,7 +377,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9de63e01d3f999fe5bf0e73a9b4a5d25",
@@ -393,7 +393,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "aca3c0515027a284f3c3c43abce73416",
@@ -409,7 +409,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9fcc53ba08e873cc410f37b58cf5e548",
@@ -425,7 +425,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "b774e2e3f667c60179a49b543207afa0",
@@ -441,7 +441,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "8116650543eeb741647296e184ac01bd",
@@ -457,7 +457,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "e823d50965d4f8f4ac3e4ef793803472",
@@ -473,7 +473,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "89d8a592fc68ed003e77f462696ae55e",
@@ -489,7 +489,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "201106a23f3daf0efcd7b2257210e994",
@@ -505,7 +505,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "2bb2ff67f9b1af9754f8118b660cfb01",
@@ -521,7 +521,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9503af4922b06e9d9fdeebb7910edb27",
@@ -537,7 +537,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9dafaa7ebcdd0a39d874996505125e02",
@@ -553,7 +553,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "5f5ebfc2d8349dcdfbe6bd8cd90b2b66",
@@ -569,7 +569,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "52ad00907e46179276ab4688bbe1a43f",
@@ -585,7 +585,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "b2682064b110217e35ad4884ccbb6af9",
@@ -601,7 +601,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "f2346c8b691079fdfb9f5332aa17bfd5",
@@ -617,7 +617,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "96dd3e1953b65fbf8d6e42bd0d358ce2",
@@ -633,7 +633,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "f6eb8126bbb8c6c317d0c8ad4aa259c2",
@@ -649,7 +649,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "dab2ffa13877ed84d760ce3637d23a58",
@@ -665,7 +665,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "83efc2863041ecff29ac1d9e8484a582",
@@ -681,7 +681,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "03340f40ba96dabf9f5b4af15bf833ef",
@@ -697,7 +697,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "5a6dd57c80a03ec848fd838254c0e38b",
@@ -713,7 +713,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "432f7cacb5907875a1ffea54e97d2664",
@@ -729,7 +729,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "d74d225c7c01045a657305e4afce3878",
@@ -745,7 +745,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "13bf471f10f0349d086553549ab5fc3a",
@@ -761,7 +761,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "02e5c6f6b43298099d660a7a098553d6",
@@ -777,7 +777,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "2f7a1abdf9eca4bbc498ae6eb4f2a2d2",
@@ -793,7 +793,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "2c24641807114521db9cdc59a18e44f0",
@@ -809,7 +809,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "845f771b3f88a976108abdffeb4a12cb",
@@ -825,7 +825,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "77365209e7a35fc239ef10af49f5b142",
@@ -841,7 +841,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "d993fea5cee51867436493400286f348",
@@ -857,39 +857,7 @@
       "validUntil": "2026-12-20",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "57e2b8fda5bb50b0b3973e9896e720d5",
-      "storeId": "auchan",
-      "name": "TRUITE FUMÉE DE FRANCE OVIVE",
-      "brand": "OVIVE",
-      "price": 3.99,
-      "originalPrice": null,
-      "unitPrice": "24.94€ / KG",
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/1375beab-062d-4759-a4e3-bf77550cb6ae/7e3efba3-1de8-35a3-ab98-5cba637e4d1c.png",
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-13",
-      "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "d9040f6373f5d918d9332d626aa25985",
-      "storeId": "auchan",
-      "name": "FILET DE SAUMON ATLANTIQUE",
-      "brand": "SANS MARQUE",
-      "price": 14.99,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/739ee775-3e8d-4aa3-acd0-25f6b8e97d22/726ea9c3-2e56-3a7a-96c1-26e811da1335.png",
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-13",
-      "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9c5c9578e79164fcb5c99205f154c904",
@@ -905,7 +873,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4d1bff2889a3ad0201b259eed642d674",
@@ -921,39 +889,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "1497f1cdbeeba65f23bf6238bc912a0e",
-      "storeId": "auchan",
-      "name": "VALENTINA - TOME 4 AZRA REED",
-      "brand": "SANSMARQUE",
-      "price": 8.9,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/519964c2-08f0-47f2-a74d-778e25dc884e/7b162156-b255-3c33-b702-259d52851e70.png",
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-13",
-      "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "de6c6e210944bcf273e1eac7fb1630b7",
-      "storeId": "auchan",
-      "name": "LES VIEUX FOURNEAUX - TOME 9 - LES AFFREUX DE LA PASSION",
-      "brand": "SANSMARQUE",
-      "price": 16,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/7c7ad318-3bd6-4973-a2d2-d3930282f63c/163d41cf-8714-3b01-a2d3-120e5bc88f64.png",
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-13",
-      "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "b20561a06bd9ad394ca84a921fa3f63b",
@@ -969,7 +905,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "402e1e7922a3dbc4f134e8804caf7ed4",
@@ -985,7 +921,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "0f3716797ef9e00f0d19ea383aacfbbb",
@@ -1001,7 +937,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4e1eaf789e25d1ab544c0f026abc89bd",
@@ -1017,7 +953,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": "10.0 € cagnottés sur la carte, 25 % cagnottés",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "7e836258d916c2f1d8714d72fdf372a8",
@@ -1033,7 +969,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": "9.98 € cagnottés sur la carte, 25 % cagnottés",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "3b74e8e83b2e78dd43950a52bceaaae6",
@@ -1049,7 +985,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": "10.0 € cagnottés sur la carte, 25 % cagnottés",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "a203f9b00a1ce92e52b6be3bf7131ae7",
@@ -1065,7 +1001,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "feea315fa53dfdac03c81116c43bd22e",
@@ -1081,279 +1017,327 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
-      "id": "18fac45b5c3cd2572dfc8032a1297993",
+      "id": "a599a00970029624623548ffb04e967d",
       "storeId": "auchan",
-      "name": "25% CAGNOTTÉS SUR VOTRE COMPTE SUR VTECH BABY ET TUT TUT BOLIDES ET AVENTURES",
-      "brand": "VTECH BABY",
-      "price": null,
+      "name": "LE JEU NINTENDO SWITCH 2",
+      "brand": "NINTENDO",
+      "price": 44.99,
       "originalPrice": null,
       "unitPrice": null,
-      "deal": "25 % cagnottés avec la carte",
-      "imageUrl": "https://content-media.bonial.biz/296eaa76-e972-40f3-a5ba-8ddf65857086/da907733-433b-3da6-872d-f62e606d92b8.png",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/457210cc-04c1-40da-ae3b-23740edebceb/2c1593d4-cc45-3f23-985a-d2508dd1845b.png",
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
-      "loyalty": "25 % cagnottés avec la carte",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
-      "id": "dc819de33412f5110e8ca3c8de6de6fe",
-      "storeId": "lidl",
-      "name": "2 coquelets",
-      "brand": "L'ÉTAL DU VOLAILLER",
-      "price": 6.49,
+      "id": "b897e63801ae1e46d35972756fe64619",
+      "storeId": "auchan",
+      "name": "LA CONSOLE PS5 PLAYSTATION PORTAL",
+      "brand": "SONY",
+      "price": 249.99,
       "originalPrice": null,
       "unitPrice": null,
       "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/bf785c08-b560-4536-a433-30d5d7f6df8d/7926378f-0a75-4d33-9dae-0db9dd74f1a3.jpg",
+      "imageUrl": "https://content-media.bonial.biz/76ec1f88-73a5-46c3-a785-0fa53a2e9057/1452f7ff-0607-3150-808e-781acdd74ff7.png",
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Auchan",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "8cac05c3547566c3a4c4c4522bd1a3c6",
+      "storeId": "auchan",
+      "name": "LE JEU PS5 ATTAQUE DES TITANS 3",
+      "brand": "BANDAI NAMCO ENT",
+      "price": 54.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/1b01a0f6-210b-494e-a238-4f0c72dd4e0d/b09d7c54-edef-391f-b655-19b31bdf9224.png",
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Auchan",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "7fdd9efe070f5d812833d2daf52d2e22",
+      "storeId": "auchan",
+      "name": "LES 10 GOBELETS 20 CL ACTUEL",
+      "brand": "ACTUEL",
+      "price": 1.69,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/a0e618e2-0df0-4c63-a1de-48dcb803295c/7c163441-a0cf-3dd0-ba8c-f002d4937130.png",
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-13",
+      "source": "https://www.bonial.fr/Enseignes/Auchan",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "5b170d23e85efbec35cd493127972c7c",
+      "storeId": "lidl",
+      "name": "2 Faux-filets Charolais",
+      "brand": "L’ÉTAL DU BOUCHER",
+      "price": 9.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/a45310ef-96ed-4a4b-afd6-5ae7b272a2ed/9c6f2456-ed98-4c29-9e57-8c5ac5353063.jpg",
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
-      "id": "59869ab9ea8c461301d4ee923969643b",
+      "id": "3afb58c3be98d8688013d9f98dce1fe9",
       "storeId": "lidl",
-      "name": "Bloc de foie gras de canard",
-      "brand": "DELUXE",
-      "price": 4.99,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/7462db73-d8fc-4690-8099-f2dce58475b0/28f6b784-d6e3-47ad-b848-fb8d78310548.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "671ea477dabcbdec69d3bad03aae2dcf",
-      "storeId": "lidl",
-      "name": "Coffret Noël",
+      "name": "2 filets de limande du Nord MSC façon meunière",
       "brand": null,
-      "price": 4.79,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/aea3daa7-46bb-46df-96b8-629e86e5c933/155ead49-9cdd-404a-bf27-44e3c2c9961f.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "bc574056424a9e8e0f8f80241e02c191",
-      "storeId": "lidl",
-      "name": "Sucettes de noël au chocolat",
-      "brand": "FAVORINA",
-      "price": 0.99,
-      "originalPrice": null,
-      "unitPrice": "1 kg = 13,20 €",
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/eb6f949e-75eb-4b8d-a0c1-9ede511ec5f3/d99a5fd5-27a6-4f80-8e35-03106c4c5ed4.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "279603805f819c0f44075ad6308a8fa9",
-      "storeId": "lidl",
-      "name": "Pyjama enfant rouge Grinch",
-      "brand": "lupilu",
-      "price": 5.99,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/e0a3287d-24b0-4254-bbe5-c7726ca85c25/454d0e68-8db5-4ce4-a87f-248ddb270174.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "ec7a2340af830841b5b23d652bc2beb6",
-      "storeId": "lidl",
-      "name": "Lentilles",
-      "brand": "FRESHONA",
-      "price": 0.98,
-      "originalPrice": 1.15,
-      "unitPrice": null,
-      "deal": "-15%",
-      "imageUrl": "https://content-media.bonial.biz/4e855963-e4c6-41ee-8e5c-3adc7cf0ab3c/54d28dd5-2dc8-49dd-b62e-eacebb71012d.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "0feefb79fc51813cb8a9337d49530891",
-      "storeId": "lidl",
-      "name": "Ventouse de levage sans fil",
-      "brand": "PARKSIDE",
-      "price": 24.99,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/d3e1c160-285c-4766-9217-b889bc9eaf48/fdfca892-0da1-4fb9-9fc3-4358f41c65af.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "2eb1d4d23c9d132a630fed0223d1db7c",
-      "storeId": "lidl",
-      "name": "Homard entier",
-      "brand": "DELUXE",
-      "price": 6.99,
-      "originalPrice": 8.99,
-      "unitPrice": null,
-      "deal": "-2 € avec lidl plus",
-      "imageUrl": "https://content-media.bonial.biz/74086b4b-8ae4-45f2-80cd-3041b0bbc02d/ee55e836-bddf-4217-a19b-0a69910fa192.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": "-2 € avec lidl plus",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "5728956e1394d13b8cb8735e72c0c4dc",
-      "storeId": "lidl",
-      "name": "Lentilles Beluga",
-      "brand": "DELUXE",
-      "price": 1.49,
-      "originalPrice": null,
-      "unitPrice": "1 kg = 2,98 €",
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/2bc2d9f6-f591-4564-a648-e23613190aff/200aad44-bc7b-4406-8211-f81abbe9d226.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "f17f635f09510208e2920c8d8fb957eb",
-      "storeId": "lidl",
-      "name": "Torsade multicéréales",
-      "brand": null,
-      "price": 1.48,
-      "originalPrice": null,
-      "unitPrice": "1 kg = 5,48 €",
-      "deal": "2+1 offert avec lidl plus",
-      "imageUrl": "https://content-media.bonial.biz/af2b8d84-1d83-4654-9729-57f1cc23961f/de19d7fe-3a5e-4750-8846-2563c1d506a1.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": "2+1 offert avec lidl plus",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "55d04b5ebd3e19615e5a492246aa7912",
-      "storeId": "lidl",
-      "name": "Legging technique premium femme",
-      "brand": "CRIVIT",
-      "price": 5.99,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/b3bf8502-6d98-4811-b23e-517bbb5bedea/dd716b00-4788-4acb-8788-2d570e2438ff.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "f45d2474f31bca2686b0ff26fd442488",
-      "storeId": "lidl",
-      "name": "Naturalis livre d'activités",
-      "brand": null,
-      "price": 3,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/7050b9ba-4926-4172-9bdb-77d77b06f20e/a24fcd35-5a17-43cc-bd68-6d7a5608f33e.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "4b0cfa5580e8c7bb888572c7bb8121ec",
-      "storeId": "lidl",
-      "name": "Escargots praliné",
-      "brand": "FAVORINA",
-      "price": 3.99,
-      "originalPrice": null,
-      "unitPrice": "1 kg = 13,30 €",
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/54415f8a-91f7-43b9-952b-3fad417ef5db/284039a1-2a57-4185-90e9-809f03d2edb3.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "e99db4b0538549129c8ceb053416cb8e",
-      "storeId": "lidl",
-      "name": "Les papillotes iconiques",
-      "brand": "RÉVILLON",
-      "price": 4.99,
-      "originalPrice": 9.98,
-      "unitPrice": "1 kg = 20,23 €",
-      "deal": "-50% sur le 2e",
-      "imageUrl": "https://content-media.bonial.biz/faa90ec4-2d09-4dcc-b2f2-74f75a9454f7/a5df9b9e-50c8-4103-b744-d98ed20165be.jpg",
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-09",
-      "source": "https://www.bonial.fr/Enseignes/Lidl",
-      "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "c568ac5b3c90f933e11ad7b49d2f9528",
-      "storeId": "lidl",
-      "name": "Pantalon freeride Premium femme",
-      "brand": "CRIVIT",
-      "price": 31.99,
-      "originalPrice": 39.99,
+      "price": 2.79,
+      "originalPrice": 3.49,
       "unitPrice": null,
       "deal": "-20% avec Lidl Plus",
-      "imageUrl": "https://content-media.bonial.biz/66833bcf-1b4a-4c6e-87cc-92d4ddb7161d/bbbc93a8-3147-42e3-9498-464f22da91e6.jpg",
+      "imageUrl": "https://content-media.bonial.biz/85232cd1-11a8-4f6b-afe1-c00a6d904855/67a302e8-08b3-4c3c-b7fb-f08dfb9e7a18.jpg",
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "loyalty": "-20% avec Lidl Plus",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
-      "id": "c5e12faf788753893a65c721a8e238fd",
+      "id": "406423e86afc619f3166cd391412f045",
       "storeId": "lidl",
-      "name": "Meuleuse d'angle sans fil",
-      "brand": "PARKSIDE PERFORMANCE",
-      "price": 34.99,
-      "originalPrice": null,
+      "name": "Kaki",
+      "brand": null,
+      "price": 0.49,
+      "originalPrice": 0.75,
       "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/1d6adb43-8257-4068-b44f-f99a0d37f6cd/7f6a2b7c-8ad8-4146-b6a2-d20203981d7b.jpg",
+      "deal": "-34% avec Lidl Plus",
+      "imageUrl": "https://content-media.bonial.biz/9341828c-5391-431b-9cbf-e7f94cb5099f/main.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": "-34% avec Lidl Plus",
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "4126f748736c8c991dfec03126ed0f6f",
+      "storeId": "lidl",
+      "name": "Queues de crevettes panées",
+      "brand": null,
+      "price": 3.19,
+      "originalPrice": 3.99,
+      "unitPrice": null,
+      "deal": "-20%",
+      "imageUrl": "https://content-media.bonial.biz/79b44099-087e-4dce-a9a2-f679188a2501/31ced0a5-5fd9-4c18-9858-1bb31e02ee45.jpg",
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-09",
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "28359c49c72dfd68daf0de8d7dbf8e4d",
+      "storeId": "lidl",
+      "name": "Crevettes ASC entières cuites",
+      "brand": null,
+      "price": 3.99,
+      "originalPrice": 4.99,
+      "unitPrice": null,
+      "deal": "-20% avec Lidl Plus",
+      "imageUrl": "https://content-media.bonial.biz/0441f0a0-7d10-4385-8402-87c6e47e483e/27b3f8b9-f74c-4ef8-90fb-12014529b09c.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": "Lidl Plus au lieu de 4,99 €",
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "381bde9cfeb9a072b40417d744fc8a3f",
+      "storeId": "lidl",
+      "name": "Raclette L'Originale",
+      "brand": "RICHEMONTS",
+      "price": 9.99,
+      "originalPrice": null,
+      "unitPrice": "1 kg = 10,52 €",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/8ee8626d-fd83-4f8f-9246-22fe1c81fa62/c3f80384-1c3f-474f-9c2b-bed024486388.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "fe4eacd8fc7cb9acb57ec792e7721ff8",
+      "storeId": "lidl",
+      "name": "Jambon de Paris",
+      "brand": "SAINT ALBY",
+      "price": 1.43,
+      "originalPrice": 2.39,
+      "unitPrice": "1 kg = 7,96 €",
+      "deal": "-40% sur le 2e",
+      "imageUrl": "https://content-media.bonial.biz/c733eab6-afa8-4362-beab-23f68f4ed585/067f3f8c-9c17-4b59-a234-2db14a1ecc83.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "99b9b05344df3519c0b5daa37e12f4e5",
+      "storeId": "lidl",
+      "name": "Shampooing, après- shampooing ou masque",
+      "brand": "PANTENE",
+      "price": 3.19,
+      "originalPrice": 5.31,
+      "unitPrice": null,
+      "deal": "-40%",
+      "imageUrl": "https://content-media.bonial.biz/39e2e007-a633-415b-b0a2-fd6d4967b49f/e5d21d1b-c76d-4bd3-a04f-0e5e5429f6ee.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "de7523362ec3112dc808fcf389443ab5",
+      "storeId": "lidl",
+      "name": "Sac poubelle haute",
+      "brand": "PURIO",
+      "price": 1.36,
+      "originalPrice": 1.94,
+      "unitPrice": null,
+      "deal": "-30% sur le 2e avec la carte Lidl Plus",
+      "imageUrl": "https://content-media.bonial.biz/a03c3978-aaa5-4e50-a1ee-f9fac8505413/501c4b01-ad25-4baf-8ced-53f2509a296d.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": "-30% sur le 2e avec la carte Lidl Plus",
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "8549ed01a8409dc5a5c328aa58eab399",
+      "storeId": "lidl",
+      "name": "Piles",
+      "brand": "ENERGIZER",
+      "price": 2.49,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/da6e5c82-11b6-4c99-97b7-75e55be2bf4e/c1bef13c-d3ff-4381-b729-7d160c9434a1.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "043df6dc607bf08be0e900158b7c08cb",
+      "storeId": "lidl",
+      "name": "Truite saumonée danoise fumée",
+      "brand": "DELUXE",
+      "price": 7.99,
+      "originalPrice": null,
+      "unitPrice": "1 kg = 26,63 €",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/81d656a2-264b-4b6d-9e2c-bdc8df7dceb3/ecadfb31-6cab-4627-bdcf-e4bf3875cd2f.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "ff6bfd94d75bfd36c272b3995d9eeefc",
+      "storeId": "lidl",
+      "name": "Pain d'épices figues noix",
+      "brand": "DELUXE",
+      "price": 1.99,
+      "originalPrice": null,
+      "unitPrice": "1 kg = 12,06 €",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/feb028a9-e8d3-497b-a029-63f0ee1d15cb/1290c237-d6b7-4b9b-a66a-8ec48e46386e.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "2b9eee324bd0a7b0f9b2317ed024e4b6",
+      "storeId": "lidl",
+      "name": "Tentacules de poulpe",
+      "brand": "DELUXE",
+      "price": 8.49,
+      "originalPrice": null,
+      "unitPrice": "1 kg = 33,96 €",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/6678275c-4951-422e-a77e-8abbeb31de86/138a21b9-a769-43a1-8ffe-007c657a6d4e.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "d7d8462c97866a569c14f8bb294a1fde",
+      "storeId": "lidl",
+      "name": "Foie gras de canard extra déveiné",
+      "brand": "DELUXE",
+      "price": 19.99,
+      "originalPrice": 24.99,
+      "unitPrice": "1 kg = 39,98 €",
+      "deal": "-20% avec lidl plus",
+      "imageUrl": "https://content-media.bonial.biz/f73ad366-6e88-4fd8-95d9-13294722737d/6236d92a-9a15-4d11-9cca-df711a031b0a.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": "avec lidl plus au lieu de 24,99 €",
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "12e42b8625ddaf9688aadbe57588287c",
+      "storeId": "lidl",
+      "name": "12 minis canelés de Bordeaux",
+      "brand": "DELUXE",
+      "price": 1.99,
+      "originalPrice": null,
+      "unitPrice": "1 kg = 11,06 €",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/e5cf4331-8856-4a8a-98b4-48d5f3519d10/53c943e9-df29-4595-bd74-802c168db5fa.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "7f08f24298ba950a2af223af8d53d33e",
+      "storeId": "lidl",
+      "name": "Mousse au chocolat",
+      "brand": "Deluxe",
+      "price": 4.99,
+      "originalPrice": null,
+      "unitPrice": "1 kg = 16,63 €",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/d59403a2-61eb-4cfe-8626-d1ed43716bcb/8ba463b1-23e0-418d-966e-13e6fec5e63f.jpg",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-09",
+      "source": "https://www.bonial.fr/Enseignes/Lidl",
+      "loyalty": null,
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "ad11d8b59d953f685f51477cc27f70f6",
@@ -1369,7 +1353,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "f96c0098e6a207984de62da8e2d16edd",
@@ -1385,7 +1369,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "b827f786c2c403cd9a119e79057722be",
@@ -1401,7 +1385,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9680ef63fd61e43730f0a3be3e66ec9a",
@@ -1417,7 +1401,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "d5924f752ae4c1a3e5fd65c44b9e760d",
@@ -1433,7 +1417,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "7e5352b641cfcab37dc950d6efe2c7b8",
@@ -1449,7 +1433,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "6784a08b1ea8bfd303a24f790d79a620",
@@ -1465,7 +1449,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "7fe5dd91b1d66e6f40f1c64cdb65cfe6",
@@ -1481,7 +1465,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4ba0e1824fffd96494304b8412b257c9",
@@ -1497,7 +1481,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "c8d3c1abade431194637bfc44f396208",
@@ -1513,7 +1497,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "f78398d43668e553f658ea35b61fd8de",
@@ -1529,7 +1513,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "ae7755cb4cd35ae8ed2a043193336680",
@@ -1545,7 +1529,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4b0c2852315d3309f19a8b79b2df4f99",
@@ -1561,7 +1545,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "e710663a6e2002d88abed8ede064b5ae",
@@ -1577,7 +1561,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "ea77bcfe541f0b653fdbf280b64513d2",
@@ -1593,7 +1577,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "cfcc5e3e4f2720c741ec9cabb5614b33",
@@ -1609,7 +1593,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "243bcfa3dadf659657580fab27e247f3",
@@ -1625,7 +1609,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "8284da537f784b27384967727930b979",
@@ -1641,7 +1625,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "849a7423d42cd8b4ecd39e1dfb266450",
@@ -1657,7 +1641,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "6102d000f08118cfff5828f1a6e79a66",
@@ -1673,7 +1657,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "40bcb9c6c1248eaf4afdf63678b81904",
@@ -1689,7 +1673,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "5cc6d6cf68e93a3fb4611d8edb6f0de5",
@@ -1705,7 +1689,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "2452f08fd7462e4d211bb08b58a40afb",
@@ -1721,7 +1705,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "c0d3e266d2f7cad2ebfd1075e9a2cdc5",
@@ -1737,7 +1721,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "8e13f53255ba4e4bdca068c7db3bd3f0",
@@ -1753,7 +1737,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "e8fd71545229ee26e1a0933b18de327e",
@@ -1769,7 +1753,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "1afbdc5092d52d074862d5b2854c305a",
@@ -1785,7 +1769,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "7804591723643d1576d6c013ad6ad265",
@@ -1801,7 +1785,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "6c69b497c70b3d204b7beb4066838121",
@@ -1817,7 +1801,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "02dba20783c139f292c481eb35e7ec1b",
@@ -1833,7 +1817,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "e242f2dceeeb7571df29028fe69e0125",
@@ -1849,7 +1833,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "667e895e6fe1a830244ffe5b369ec629",
@@ -1865,7 +1849,7 @@
       "validUntil": "2027-01-03",
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "loyalty": null,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     }
   ],
   "locationLabel": "Paris 75003",
@@ -1880,7 +1864,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "6b643f4750e13b1133f972ddfa3a96a5",
@@ -1892,7 +1876,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "e9d7488b5a8fe91ccf9b941daf462bcb",
@@ -1904,7 +1888,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "795bde1b0ff2ab0f167445235d2d7ce9",
@@ -1916,7 +1900,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9023519a3d591e1acc8e7874cb1e12df",
@@ -1928,7 +1912,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "cc30453995373ce7c1d5621848533877",
@@ -1940,7 +1924,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "437767f671d4fce533a85a0a8f752d27",
@@ -1952,7 +1936,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "09ed3c7c706f20647d9d03409285e0e7",
@@ -1964,7 +1948,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "8b30c6743a323ba0591617537389a64b",
@@ -1976,7 +1960,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "7178631309d98ccd1a3e6489e4c79849",
@@ -1988,7 +1972,7 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "fb7c1e8b9c76db204384aca4ac26e436",
@@ -2000,19 +1984,19 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
-      "id": "0f63e3c483ed1a6783f7b337094aaaa7",
+      "id": "43d1cb35e7c089ac3a963e7f5f3180bc",
       "storeId": "leclerc",
-      "title": "NOTRE SÉLECTION DE NOËL",
+      "title": "DES FÊTES GOURMANDES",
       "url": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "validFrom": "2026-12-01",
+      "validFrom": "2026-12-08",
       "validUntil": "2026-12-19",
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "62e2993e0a415337e2c0131f655aefcf",
@@ -2024,7 +2008,19 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
+    },
+    {
+      "id": "0f63e3c483ed1a6783f7b337094aaaa7",
+      "storeId": "leclerc",
+      "title": "NOTRE SÉLECTION DE NOËL",
+      "url": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-19",
+      "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "7465e1de44d694dcd61ff239fc936338",
@@ -2036,19 +2032,7 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
-    },
-    {
-      "id": "d602ed4f9c248860339c277938b7ff9a",
-      "storeId": "leclerc",
-      "title": "LA SÉLECTION DE FIN D'ANNÉE",
-      "url": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "validFrom": "2026-12-01",
-      "validUntil": "2026-12-26",
-      "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
-      "stale": false,
-      "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "dd19d202f4f382c22f7036f372f961c0",
@@ -2060,7 +2044,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "b8df5516d60619977a12454b2f7c1bc2",
@@ -2072,7 +2056,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "8c65dba01463f97431db106142ef01dd",
@@ -2084,7 +2068,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "dc46a42cc9398335f71ff6a4d050c213",
@@ -2096,7 +2080,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "01aecef218bf97e8efc7f921f31ed678",
@@ -2107,7 +2091,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "12f64446d240214af67b286e42829ef3",
@@ -2118,7 +2102,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "e849311226c06969b31a62dd6f5d0320",
@@ -2129,7 +2113,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "a98fb703a532488123d78b8f0064bc26",
@@ -2140,7 +2124,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "1c5ea5047a4eaa10b44ab0525a32e192",
@@ -2151,7 +2135,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "3080dfb740c083c93f558b920179d6d5",
@@ -2162,7 +2146,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "034777aa8246d61ab280a7f2ca1d3dd7",
@@ -2173,7 +2157,7 @@
       "validUntil": "2026-12-24",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "d306177708a1fc4daf0bbe2950b7dfa9",
@@ -2184,7 +2168,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "e6a9417e2f2b02c30a69af6441079ac4",
@@ -2195,7 +2179,7 @@
       "validUntil": "2026-12-12",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "75b21e022ac86f8149d08c9c3ac4c5e6",
@@ -2206,7 +2190,7 @@
       "validUntil": "2026-12-13",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4828783579fbd791af8a0b6632117567",
@@ -2218,7 +2202,7 @@
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4ce2951396aee571d7949161fe0dea05",
@@ -2229,7 +2213,7 @@
       "validUntil": "2026-12-09",
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "b986306ff93770b3e3edb7c4da01811f",
@@ -2240,7 +2224,7 @@
       "validUntil": "2026-12-10",
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "c8f052d6b1704e8f4c3ba984573d30cf",
@@ -2251,7 +2235,7 @@
       "validUntil": "2026-12-27",
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "228fc7d86c85e72e6758a7042f7b28f4",
@@ -2263,7 +2247,7 @@
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "9cb93c1d7d3c7b4a96871a3e91d2faa6",
@@ -2275,7 +2259,7 @@
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "5ce4020894441faa43304913c5642186",
@@ -2287,7 +2271,7 @@
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "254aec2b7b0b1034e8889a8ced684220",
@@ -2299,7 +2283,7 @@
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "f5a5584a8dbda20aca06365351340143",
@@ -2311,7 +2295,7 @@
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "b8a76af7dabdf450b46480c3a300a219",
@@ -2323,7 +2307,7 @@
       "source": "https://www.bonial.fr/Enseignes/Grand-Frais",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     },
     {
       "id": "4715555f114cdf40f2cbce3af8387cb2",
@@ -2335,7 +2319,7 @@
       "source": "https://www.bonial.fr/Enseignes/Picard",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-08T15:02:52.866Z"
+      "fetchedAt": "2026-12-09T17:32:02.782Z"
     }
   ],
   "stores": [
