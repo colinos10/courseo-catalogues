@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T14:57:21.075Z",
+ "generatedAt": "2026-12-12T19:08:27.416Z",
  "locationLabel": "Paris 75003",
  "center": {
   "lat": 48.8558,
@@ -691,7 +691,7 @@
    "lat": 48.865056,
    "lng": 2.331471,
    "address": "205 Rue Saint-Honoré, 75001 Paris",
-   "openingHours": null
+   "openingHours": "Mo-Sa 07:00-22:00; Su 10:00-13:00"
   },
   {
    "id": "node/4040161916",
@@ -1655,15 +1655,6 @@
    "lng": 2.354507,
    "address": null,
    "openingHours": "Mo-Sa 08:30-21:00, Su 09:00-18:00"
-  },
-  {
-   "id": "node/3008226941",
-   "storeId": "g20",
-   "name": "G20",
-   "lat": 48.866989,
-   "lng": 2.347887,
-   "address": "85bis Rue Réaumur",
-   "openingHours": "Mo-Sa 08:30-22:00; Su 09:00-21:00"
   },
   {
    "id": "node/3059539671",
