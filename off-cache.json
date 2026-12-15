@@ -186,5 +186,23 @@
  "bague en or jaune oxydes de zirconium": {
   "off": null,
   "checkedAt": 1796929537765
+ },
+ "carrefour bio huile d olive vierge extra": {
+  "off": {
+   "code": "3560070910366",
+   "name": "Huile d\\'olive vierge extra",
+   "quantity": "1 l",
+   "nutriScore": "b",
+   "ecoScore": "c",
+   "novaGroup": 2,
+   "ingredients": "Huile d'olive vierge extra issue de l'agriculture biologique.",
+   "energyKcal": 823,
+   "fat": 91,
+   "saturatedFat": 13,
+   "sugars": 0,
+   "salt": 0,
+   "proteins": 0
+  },
+  "checkedAt": 1797379042757
  }
 }
