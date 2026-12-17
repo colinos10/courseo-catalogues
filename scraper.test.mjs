@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {parseDocument,mergeFeed,allowed,storeId,periodFromTitle,parseOffers} from './scraper.mjs';
+import {stores} from './common.mjs';
 test('recognises brands including accents',()=>{
   assert.equal(storeId('Intermarché'), 'intermarche');assert.equal(storeId('E.Leclerc'),'leclerc');assert.equal(storeId('Magasins U'),'superu');assert.equal(storeId('Inconnu'),null);
 });
@@ -19,7 +20,7 @@ test('keeps direct PDFs and ignores generic catalogue links',()=>{
 test('errors never generate demonstration prices or resurrect expired brochures',()=>{
   const now=new Date('2026-10-29T12:00:00Z');
   const old=[{id:'demo_carrefour',storeId:'carrefour',url:'https://www.carrefour.fr/catalogues'},{id:'old',storeId:'lidl',url:'https://www.lidl.fr/a.pdf',validUntil:'2026-10-28',fetchedAt:now.toISOString()}];
-  const feed=mergeFeed([],old,now);assert.equal(feed.catalogues.length,0);assert.equal(feed.stores.length,13);assert.equal(feed.offers.length,0);assert.equal(feed.stores.every(s=>s.status==='unavailable'),true);
+  const feed=mergeFeed([],old,now);assert.equal(feed.catalogues.length,0);assert.equal(feed.stores.length,stores.length);assert.equal(feed.offers.length,0);assert.equal(feed.stores.every(s=>s.status==='unavailable'),true);
 });
 test('retains recent last known links while marking them stale',()=>{
   const old=[{id:'old',storeId:'lidl',url:'https://www.lidl.fr/a.pdf',validUntil:'2026-11-02',fetchedAt:'2026-10-28T12:00:00Z'}];
@@ -100,4 +101,12 @@ test('détecte les promos réservées à la carte ou à l\'appli', async () => {
   assert.equal(loyaltyCondition('Soit 2,50 € crédités sur votre carte'), 'Soit 2,50 € crédités sur votre carte');
   assert.equal(loyaltyCondition('Brut, Blanc, 75 cl.'), null);
   assert.equal(loyaltyCondition(null), null);
+});
+test('new store brands are recognised',()=>{
+  assert.equal(storeId('Netto'),'netto');
+  assert.equal(storeId('Casino Supermarché'),'casino');
+  assert.equal(storeId('Leader Price'),'leaderprice');
+  assert.equal(storeId('Naturalia'),'naturalia');
+  assert.equal(storeId('La Vie Claire'),'lavieclaire');
+  assert.equal(storeId('Grand Frais'),'grandfrais');
 });
