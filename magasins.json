@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T19:08:27.416Z",
+ "generatedAt": "2026-12-20T09:50:37.307Z",
  "locationLabel": "Paris 75003",
  "center": {
   "lat": 48.8558,
@@ -240,7 +240,7 @@
    "name": "Carrefour City",
    "lat": 48.873054,
    "lng": 2.362247,
-   "address": null,
+   "address": "Rue des Vinaigriers, 75010 Paris",
    "openingHours": "Mo-Sa 07:00-22:00; Su 09:00-13:00"
   },
   {
@@ -883,6 +883,33 @@
    "openingHours": "Mo-Sa 08:30-22:00; Su 09:00-12:45,13:00-21:00"
   },
   {
+   "id": "node/418077552",
+   "storeId": "casino",
+   "name": "Casino",
+   "lat": 48.86625,
+   "lng": 2.379429,
+   "address": "Rue Oberkampf, 75011",
+   "openingHours": "24/7"
+  },
+  {
+   "id": "node/8999638229",
+   "storeId": "casino",
+   "name": "Casino",
+   "lat": 48.852017,
+   "lng": 2.346359,
+   "address": null,
+   "openingHours": "11:00-02:00; Mo,Th 11:00-14:00 closed"
+  },
+  {
+   "id": "node/8068619009",
+   "storeId": "casino",
+   "name": "Casino Shop",
+   "lat": 48.841008,
+   "lng": 2.362189,
+   "address": "30 Boulevard de l'Hôpital, 75005 Paris",
+   "openingHours": "Mo-Sa 08:00-22:00"
+  },
+  {
    "id": "node/268058252",
    "storeId": "franprix",
    "name": "Franprix",
@@ -1384,7 +1411,7 @@
    "lat": 48.863512,
    "lng": 2.3346,
    "address": null,
-   "openingHours": "Mo-Sa 07:30-22:00; Su 09:00-22:00"
+   "openingHours": "Mo-Sa 07:30-22:45; Su 09:00-22:45"
   },
   {
    "id": "node/4448519359",
@@ -1801,6 +1828,69 @@
    "openingHours": "Mo-Sa 08:00-22:00; Su 09:00-22:00"
   },
   {
+   "id": "node/3377536377",
+   "storeId": "lavieclaire",
+   "name": "La Vie Claire",
+   "lat": 48.860528,
+   "lng": 2.370785,
+   "address": null,
+   "openingHours": "Mo-Sa 09:30-20:00; Su 09:00-12:30"
+  },
+  {
+   "id": "node/3980826490",
+   "storeId": "lavieclaire",
+   "name": "La Vie Claire",
+   "lat": 48.861441,
+   "lng": 2.343051,
+   "address": null,
+   "openingHours": "Mo-Sa 09:30-20:00"
+  },
+  {
+   "id": "node/4224614794",
+   "storeId": "lavieclaire",
+   "name": "La Vie Claire",
+   "lat": 48.876079,
+   "lng": 2.348233,
+   "address": null,
+   "openingHours": "Mo-Sa 09:30-20:00; Su 10:00-12:30"
+  },
+  {
+   "id": "node/4257560398",
+   "storeId": "lavieclaire",
+   "name": "La Vie Claire",
+   "lat": 48.871469,
+   "lng": 2.357232,
+   "address": "68 Rue du Faubourg Saint-Martin, 75010 Paris",
+   "openingHours": "Mo-Sa 10:00-20:00; Su 10:00-13:00"
+  },
+  {
+   "id": "node/4817690465",
+   "storeId": "lavieclaire",
+   "name": "La Vie Claire",
+   "lat": 48.835706,
+   "lng": 2.35004,
+   "address": null,
+   "openingHours": "Mo-Sa 09:30-20:00; Su 09:30-12:30"
+  },
+  {
+   "id": "node/5016388535",
+   "storeId": "lavieclaire",
+   "name": "La Vie Claire",
+   "lat": 48.856041,
+   "lng": 2.378659,
+   "address": null,
+   "openingHours": "Mo-Sa 09:30-20:00; Su 09:00-12:30"
+  },
+  {
+   "id": "node/5842216363",
+   "storeId": "lavieclaire",
+   "name": "La Vie Claire",
+   "lat": 48.854569,
+   "lng": 2.338155,
+   "address": null,
+   "openingHours": "Mo-Sa 09:30-20:00"
+  },
+  {
    "id": "node/8113021217",
    "storeId": "leclerc",
    "name": "E.Leclerc",
@@ -1834,7 +1924,7 @@
    "lat": 48.870112,
    "lng": 2.355063,
    "address": null,
-   "openingHours": "Mo-Sa 08:00-20:00; Su 08:30-12:15"
+   "openingHours": "Mo-Sa 08:00-20:00; Su 08:00-12:15"
   },
   {
    "id": "node/9006982437",
@@ -1843,7 +1933,7 @@
    "lat": 48.863923,
    "lng": 2.378411,
    "address": "83 Rue Saint-Maur, 75011 Paris",
-   "openingHours": "Mo-Sa 08:30-21:00; Su 08:30-12:30"
+   "openingHours": "Mo-Sa 08:00-21:00; Su 08:00-12:15"
   },
   {
    "id": "way/406747469",
@@ -1906,7 +1996,7 @@
    "lat": 48.865324,
    "lng": 2.375487,
    "address": null,
-   "openingHours": "Mo-Sa 08:00-22:30; Su 09:00-13:00; 2026 Dec 13,2026 Dec 20 09:00-19:00; 2026 Dec 24,2026 Dec 31 08:00-20:00"
+   "openingHours": "Mo-Sa 08:00-22:30; Su 09:00-13:00; 2026 Dec 20 09:00-19:00; 2026 Dec 24,2026 Dec 31 08:00-19:50"
   },
   {
    "id": "node/4016900395",
@@ -2131,7 +2221,7 @@
    "lat": 48.854205,
    "lng": 2.363302,
    "address": "71 Rue Saint-Antoine, 75004 Paris 4eme Arrondissement",
-   "openingHours": "Mo-Sa 09:00-21:50; Su 09:00-20:20"
+   "openingHours": "Mo-Sa 09:00-21:50; Su 09:00-20:20; 2026 Dec 24,2026 Dec 31 09:00-19:50"
   },
   {
    "id": "node/3354120057",
@@ -2186,6 +2276,186 @@
    "lng": 2.322672,
    "address": "31 Rue du Départ, 75014 Paris 14e Arrondissement",
    "openingHours": "Mo-Su 08:00-23:40"
+  },
+  {
+   "id": "node/428144809",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.864625,
+   "lng": 2.355528,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-19:30"
+  },
+  {
+   "id": "node/496114762",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.864699,
+   "lng": 2.368916,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/806037304",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.842941,
+   "lng": 2.338165,
+   "address": "78 Boulevard Saint-Michel, 75006",
+   "openingHours": "Mo-Sa 09:00-20:45, Su 09:00-12:45"
+  },
+  {
+   "id": "node/865211216",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.863675,
+   "lng": 2.346336,
+   "address": "11/13 Rue Montorgueil, 75001 Paris",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-19:30"
+  },
+  {
+   "id": "node/1489467287",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.876533,
+   "lng": 2.340286,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-19:30"
+  },
+  {
+   "id": "node/1594817861",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.844473,
+   "lng": 2.328621,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/2126361727",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.871871,
+   "lng": 2.343317,
+   "address": "6 Rue du Faubourg Montmartre, 75009 Paris",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/2139158103",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.867411,
+   "lng": 2.346507,
+   "address": "75002 Paris",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/2160622352",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.870011,
+   "lng": 2.352134,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-21:00; Su 10:00-13:00"
+  },
+  {
+   "id": "node/2685586034",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.858636,
+   "lng": 2.351028,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-19:00"
+  },
+  {
+   "id": "node/2788471644",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.841555,
+   "lng": 2.349547,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/3421420442",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.875376,
+   "lng": 2.356587,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/3875439228",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.849468,
+   "lng": 2.378676,
+   "address": "22 Rue d'Aligre, 75012",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-19:00"
+  },
+  {
+   "id": "node/4539232060",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.870359,
+   "lng": 2.371001,
+   "address": "154 Avenue Parmentier, 75010 Paris",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/5963983103",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.855374,
+   "lng": 2.325138,
+   "address": "Rue du Bac",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-19:00"
+  },
+  {
+   "id": "node/6003297015",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.851686,
+   "lng": 2.376597,
+   "address": "94 Avenue Ledru-Rollin, 75011 Paris",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-20:00"
+  },
+  {
+   "id": "node/7431585942",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.865554,
+   "lng": 2.37406,
+   "address": "75011 Paris",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/7578573001",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.857435,
+   "lng": 2.380114,
+   "address": "132 Rue de la Roquette, 75011 Paris",
+   "openingHours": "Mo-Sa 08:00-22:00; Su 09:00-13:00"
+  },
+  {
+   "id": "node/9558673804",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.845977,
+   "lng": 2.35168,
+   "address": null,
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-12:45"
+  },
+  {
+   "id": "node/10596373750",
+   "storeId": "naturalia",
+   "name": "Naturalia",
+   "lat": 48.854083,
+   "lng": 2.363904,
+   "address": "59 Rue Saint-Antoine, 75004 Paris",
+   "openingHours": "Mo-Sa 09:00-20:45; Su 09:00-20:00"
   },
   {
    "id": "node/845181902",
@@ -2510,6 +2780,15 @@
    "lng": 2.347096,
    "address": "15 Rue des Petits Carreaux, Paris",
    "openingHours": "Mo-Sa 08:00-22:00; Su 09:00-22:00"
+  },
+  {
+   "id": "node/775370004",
+   "storeId": "superu",
+   "name": "U Express",
+   "lat": 48.870451,
+   "lng": 2.3578,
+   "address": null,
+   "openingHours": null
   },
   {
    "id": "node/1256923857",
