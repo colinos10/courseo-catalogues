@@ -1,262 +1,262 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T12:42:06.998Z",
+  "generatedAt": "2026-12-29T11:53:01.156Z",
   "offers": [
     {
-      "id": "540fe2b355acc62b7bc539d67c4e3f13",
+      "id": "1836ee6b80f9a6807224375edf16a9ad",
       "storeId": "carrefour",
-      "name": "Blended Scotch Whisky",
-      "brand": "LABEL 5",
-      "price": 17.94,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": "5.38 € cagnottés sur la carte, 30% d'économies",
-      "imageUrl": "https://content-media.bonial.biz/dab8d62d-7889-4841-aa70-c8c7b19c7dc9/4f476fc3-f502-3fd9-b5fc-eb677d5ff072.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": "Offre réservée aux porteurs de Carte fidélité",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "b1059c686b5ac560e5806baac4dfc78e",
-      "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut",
-      "brand": "LEPRINCE-ROYER",
-      "price": 17.5,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/4f55b48a-ac0d-4fd7-a8de-fde5515ec4ee/e98b1dab-2573-3a97-a93c-1764073f22fb.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "bae3c54331891a3aee9cab358ae0e281",
-      "storeId": "carrefour",
-      "name": "A.O.P. Champagne Esprit Brut",
-      "brand": "BY F.DUBOIS",
-      "price": 17.23,
-      "originalPrice": 26.1,
-      "unitPrice": null,
-      "deal": "Promo : 34%",
-      "imageUrl": "https://content-media.bonial.biz/6bda0dc0-79bc-429c-a5d7-f4b1f619da21/0f558f66-9fb0-3ecc-89a5-398b53448875.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "56dd2328d89ae9b8aa0577a8bedd5281",
-      "storeId": "carrefour",
-      "name": "A.O.P. Champagne Esprit Brut Grand Cru",
-      "brand": "BARON-FUENTÉ",
-      "price": 20.17,
-      "originalPrice": 26.9,
+      "name": "Couette microfibre tempérée",
+      "brand": "TEX HOME",
+      "price": 18.74,
+      "originalPrice": 24.99,
       "unitPrice": null,
       "deal": "Promo : 25%",
-      "imageUrl": "https://content-media.bonial.biz/4244b35d-c954-4bed-a7eb-b6606ccc03e5/cc59fca9-cf76-34b9-9554-92159501fc57.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "imageUrl": "https://content-media.bonial.biz/f6f795cc-0d34-4232-976d-6fd7ef821273/b1260445-1bfb-3559-96ab-97ad5231bfc6.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "589e4969e64fe857efe9e71eecca3bd0",
+      "id": "f09c792096be734179aa359f4f92a0af",
       "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut cuvée Florens",
-      "brand": "DE CASTELLANE",
-      "price": 19.9,
-      "originalPrice": null,
+      "name": "Couette lavable 95° tempérée",
+      "brand": "TEX HOME",
+      "price": 22.49,
+      "originalPrice": 29.99,
       "unitPrice": null,
-      "deal": "3.98 € cagnottés sur la carte, 20% d'économies",
-      "imageUrl": "https://content-media.bonial.biz/1c4a915f-ee54-42f2-aa5b-7697ddc1b0f8/725af9ed-6cac-3207-ad24-4af41cd8a889.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": "Offre réservée aux porteurs de Carte fidélité",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "4f91b71d922c8cbbf419f2b286727c63",
-      "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut millésimé vintage",
-      "brand": "CANARD DUCHÊNE",
-      "price": 25.9,
-      "originalPrice": 28.9,
-      "unitPrice": null,
-      "deal": "1 acheté = 3€ de remise",
-      "imageUrl": "https://content-media.bonial.biz/5b4dc22a-0bef-4915-a70a-d32144f71756/da4eb89b-f8ce-30ed-b7b8-c4596ceacebb.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "deal": "Promo : 25%",
+      "imageUrl": "https://content-media.bonial.biz/fed1c75b-b9c0-41b7-967b-30e1023c3634/7d76a455-c8ea-3670-842b-cb58ad2a0d76.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "88e34711aabe24e707a1484fa59842bb",
+      "id": "2203e3a1922e6e6cbdf0a5cf2a082929",
       "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut Grand Cru",
-      "brand": "MALLOL-GANTOIS \"RÉSERVE\"",
-      "price": 22.9,
-      "originalPrice": null,
+      "name": "Couette anti-acariens tempérée",
+      "brand": "TEX HOME",
+      "price": 26.24,
+      "originalPrice": 34.99,
       "unitPrice": null,
-      "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/84bbe10f-234a-4ac8-a8ab-2f74a7975ba4/b460ff4e-f843-393a-909b-247018099770.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "deal": "Promo : 25%",
+      "imageUrl": "https://content-media.bonial.biz/ba315c53-682e-4545-bc80-da556ada8df3/73922550-d827-32ac-a801-c81ffb41a41f.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "ddf0772e8ca9a2012a08c5a2cf9e1aac",
+      "id": "9bb87abb74d3cd1534f79728d9f6bd47",
       "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut Cordon Rouge",
-      "brand": "G.H. MUMM",
-      "price": 59.9,
-      "originalPrice": 62.9,
+      "name": "Couette \"Activ'Air\"",
+      "brand": "DODO",
+      "price": 27.99,
+      "originalPrice": 34.99,
       "unitPrice": null,
-      "deal": "1 acheté = 3€ de remise",
-      "imageUrl": "https://content-media.bonial.biz/260e0677-4463-4638-ab82-4e9b71eacc55/1d9d0b4c-dd16-3360-8cb2-b72dcd7058df.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "deal": "Promo : 20%",
+      "imageUrl": "https://content-media.bonial.biz/a005642c-d93f-496a-853d-770914354cc2/aa67edba-136c-3c40-8975-b0b1e96c030f.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "cb9e74cad9d9e8e807e29dd6e910e5a3",
+      "id": "7f0d7b6d3f8aa86cebf0c5fe2273de5d",
       "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut",
-      "brand": "CANARD-DUCHÊNE \"CHARLES VII\"",
-      "price": 27.9,
-      "originalPrice": 30.9,
+      "name": "Couette \"anti-acarien Saniprotect\"",
+      "brand": "DODO",
+      "price": 35.99,
+      "originalPrice": 44.99,
       "unitPrice": null,
-      "deal": "1 acheté = 3€ de remise",
-      "imageUrl": "https://content-media.bonial.biz/8d74bbde-09ef-4c65-ad05-08fbb5a3259f/6af79c2a-95f1-3821-9b2d-22f053832c34.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "deal": "Promo : 20%",
+      "imageUrl": "https://content-media.bonial.biz/daf47dcb-49b5-4440-a468-c65ba82281f5/cc690a4a-67fa-3303-8bbb-68eb28913168.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "6f68748788d0884a25aabb79ea1d5f88",
+      "id": "3091fac4c9724dd03cb733ad2ef62454",
       "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut",
-      "brand": "VEUVE CLICQUOT",
-      "price": 43.95,
+      "name": "Couette basic imprimée",
+      "brand": "TEX BASIC",
+      "price": 10.99,
       "originalPrice": null,
       "unitPrice": null,
       "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/841aab72-ccff-40a6-a766-448ccd1b234e/c3ada411-0ff1-37fa-bfc4-f1a1b24d2fa1.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "imageUrl": "https://content-media.bonial.biz/df407747-d328-4834-80ef-8a759d78853f/c48a39c7-58fb-357f-99ba-fd420c6f8927.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "cb52d4375291e501fa9b281750510e4d",
+      "id": "6c69214a547a7ec8e814a6062df8053e",
       "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut Millésimé",
-      "brand": "TSARINE",
-      "price": 30.51,
-      "originalPrice": 33.9,
+      "name": "Couette imprimée",
+      "brand": "COLAS NORMAND",
+      "price": 24.5,
+      "originalPrice": 35,
       "unitPrice": null,
-      "deal": "Promo : 10%",
-      "imageUrl": "https://content-media.bonial.biz/40401867-938d-4290-a22d-ee7ebb1d5d79/9982883c-a459-3faf-bef2-315a7d124bfc.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "deal": "Promo : 30%",
+      "imageUrl": "https://content-media.bonial.biz/c5dbc025-1309-471c-ac77-a3a5b4840f9d/c5022391-1b12-3e80-8b8b-60be5218e0b2.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "2211baf2eba1e1b23359a4e5e2dbb9b9",
+      "id": "7da4fa6f36c837d17c9a2c6db08fb22a",
       "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut 1er Cru",
-      "brand": "MONOPOLE HEIDSIECK & C° \"WHITE TOP\"",
-      "price": 21.75,
-      "originalPrice": 32.95,
+      "name": "La couette anti-acarien tempérée",
+      "brand": "TEX HOME",
+      "price": 26.24,
+      "originalPrice": 34.99,
       "unitPrice": null,
-      "deal": "Promo : 34%",
-      "imageUrl": "https://content-media.bonial.biz/a3c6f826-380b-42c9-a3d8-eae4c01e4989/54502c81-df2d-3135-b902-cecd1f12fc39.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "deal": "Promo : 25%",
+      "imageUrl": "https://content-media.bonial.biz/6c3d606c-969f-4b7c-ad71-639aa0ce8769/0ef8dfc1-94ff-3449-8f6e-e2bfe4609318.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "d88b6d3428b93a55df929ae7691ca436",
+      "id": "47f1c69bb9f9f3167212bf0ada6b617a",
       "storeId": "carrefour",
-      "name": "A.O.P. Crémant de Loire",
-      "brand": "BELLECOURT LAGRAVIÈRE",
-      "price": 5.33,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": "Le 2ème à -50%",
-      "imageUrl": "https://content-media.bonial.biz/bdc13d01-50a6-4527-af7e-cba7403adfda/6d69e410-ecda-374f-893d-0a9e470d4666.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "343bd76ea562458c8488e804cb87494d",
-      "storeId": "carrefour",
-      "name": "A.O.P. Crémant de Bourgogne",
-      "brand": "COUVENT DES VISITANDINES",
-      "price": 8.95,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": "Prenez en 3 = Payez en 2",
-      "imageUrl": "https://content-media.bonial.biz/7cf23388-4554-48d1-ac3c-5cad0c384846/5a8ff7d2-0182-3303-a9e9-2261bcdcda36.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "101913aea8be7674ba328336bbae738c",
-      "storeId": "carrefour",
-      "name": "A.O.P. Alsace",
-      "brand": "ARTHUR METZ",
-      "price": 7.95,
-      "originalPrice": null,
-      "unitPrice": null,
-      "deal": "Le 2ème à -50%",
-      "imageUrl": "https://content-media.bonial.biz/f01e1aaa-a67a-4654-a63b-a459b1b0b5b8/6c394655-7daf-3f91-b5a1-6f09ff3af656.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "e598e7419dd5b328f6b71c70b2fce881",
-      "storeId": "carrefour",
-      "name": "A.O.P. Champagne Brut Réserve",
-      "brand": "E.MICHEL",
-      "price": 20.9,
+      "name": "Parure de lit \"Oasis\" issue de l'agriculture biologique",
+      "brand": "TEX HOME",
+      "price": 8.99,
       "originalPrice": null,
       "unitPrice": null,
       "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/c3176ea4-f8ed-4e4d-a331-8a6ee1ac9975/07371bd4-f768-32c2-a3ae-ab9f52670af7.jpeg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
+      "imageUrl": "https://content-media.bonial.biz/e0eac9bb-5e0a-477f-a4c9-be19a9671cbe/233af8ab-93ca-3be7-9517-84609ac2ca40.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "loyalty": "Offre réservée aux porteurs de Carte fidélité",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "e5064abc2d9001d641b265bd22c9f0cd",
+      "storeId": "carrefour",
+      "name": "Parure de lit \"Oasis\"",
+      "brand": null,
+      "price": 8.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/027e912c-6166-4c43-acde-d10354b41443/9f148abf-b398-3e9a-9a3f-bd0d2d66c1d8.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "701e94e01a8f7a36569d3ea8f92796c0",
+      "storeId": "carrefour",
+      "name": "Parure de lit \"SILVER FIRS\"",
+      "brand": "TEX HOME",
+      "price": 35.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/fd99db14-4a40-4f38-a2b2-bdbbf2ffe024/f8b55b2d-aa45-3349-bee4-9d9ed7dc94c1.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "65c231ffd8b5549e0f7a49fd0df62e41",
+      "storeId": "carrefour",
+      "name": "Parure de lit \"FLANEL XMAS\"",
+      "brand": "TEX HOME",
+      "price": 35.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/819c87a9-43f9-433b-90c2-ab9744ecafaa/41463e8e-b640-3e6b-ad95-e51330c31735.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "2063e4f63329ce63665b2cd49d71c8e7",
+      "storeId": "carrefour",
+      "name": "Parure de lit 140 x 200 cm \"TECKEL XMAS\"",
+      "brand": "TEX HOME",
+      "price": 29.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/68bfff77-d4db-421c-912b-fdd087926627/e2a5b91b-5a13-39d9-8192-6e7fa4d6403d.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "12e512e744d4a66bbaf14868557ebbb8",
+      "storeId": "carrefour",
+      "name": "Parure de lit \"PawPatrol\"",
+      "brand": "NICKELODEON",
+      "price": 29.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/38bb29f0-8b23-4388-9b9d-7aa0d999cfe3/6b81c241-01a6-3629-9631-b2fba5f88843.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "81e436d0746aa5ffeea0e6c33db4a2d2",
+      "storeId": "carrefour",
+      "name": "Parure \"Junior Animals\"",
+      "brand": "TEX BASIC",
+      "price": 8.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/7541190c-4a92-4930-b4a9-b561d3db74ef/f935b665-6d39-3e8a-9dfe-31763931edcf.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "81cb6ffa53ea32aa798b41dfb0f73953",
+      "storeId": "carrefour",
+      "name": "Parure de lit 200 x 200 cm \"Flanel Xmas\"",
+      "brand": "TEX HOME",
+      "price": 35.99,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/04877631-9b54-4b9e-b28b-206e19a80b08/41463e8e-b640-3e6b-ad95-e51330c31735.jpeg",
+      "validFrom": "2026-12-16",
+      "validUntil": "2026-12-29",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "b9935ffa133ecfafca07707be25c2704",
@@ -272,7 +272,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "668396c17634452213a324b141e53fec",
@@ -288,7 +288,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "f29d0d90657e639cd3fe67bc08ec5b68",
@@ -304,7 +304,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "d8bb9960baa820b8d2db12b702078a83",
@@ -320,7 +320,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "e8fb729a8bfa0eb78b612a4aa6553be0",
@@ -336,7 +336,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "1449e4a4360982e683b09ac43295ac11",
@@ -352,7 +352,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "ca662ddbcd20103d20d33c908519207e",
@@ -368,7 +368,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "5e3ad669c275bbdd8f4fe8de3d75203a",
@@ -384,7 +384,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "4a65a82d98e919d8070ef7c122b7ff9a",
@@ -400,7 +400,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "3f6076ca0718731293bbb25cfd74b574",
@@ -416,7 +416,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "2a513fbb88bbb778673399a4842b46a7",
@@ -432,7 +432,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "330122ebe041b777de2b40cd05d34ee3",
@@ -448,7 +448,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "334feb678fe07271b41b0b06dff1a81e",
@@ -464,7 +464,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "beb9ae1191d0612a20e934a5d9fee979",
@@ -480,7 +480,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "6705601cde64a1e9b601c843a8498f7a",
@@ -496,7 +496,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "f7d235a314872ce9cbeb069af18f965d",
@@ -512,7 +512,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "17c7ef5e463db919723a66a1b94baec0",
@@ -528,7 +528,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "634139b37d11bd61b469e9480d6b76ac",
@@ -544,7 +544,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "19d01dca5fdbbe7adebb18f7f501d14d",
@@ -560,7 +560,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "5999ea9e74d061de006ce7eadaa02797",
@@ -576,7 +576,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "ba587392c9066401b731599da4a5a2b3",
@@ -592,7 +592,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "b15bdd94e1bcf1e807b89c3683ef9e30",
@@ -608,7 +608,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": "1.6 € cagnottés sur la carte, 20 % cagnottés",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "d3e3ab45e3e7d527f0ab4d6fa6485104",
@@ -624,7 +624,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": "1.1 € cagnottés sur la carte, 20 % cagnottés",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "4830d993782d370afc6c2bb6641059ab",
@@ -640,7 +640,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": "4.6 € cagnottés sur la carte, 20 % cagnottés",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "de1796df493f8ed0c4fd201d2d04f964",
@@ -656,7 +656,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "307ca1f3cf4167d470498d82d0a7ab6e",
@@ -672,7 +672,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": "1.0 € cagnottés sur la carte, 20 % cagnottés",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "69080162116bffeb9c305d36a6fa8b2b",
@@ -688,7 +688,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "55ea1f08b5fced45e299e9019d1fb2e5",
@@ -704,7 +704,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "d0e4b2b36cd122db4780751555ff9c07",
@@ -720,7 +720,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "2239b87f896fbb7a1164ddcebd740017",
@@ -736,7 +736,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "efd1d6fb1c684caa35bf7b9219206ebc",
@@ -752,7 +752,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "842e6330dc4596f666adc3cc43c3ca4d",
@@ -768,7 +768,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "d0803f17a0c175a7c93ff6316a2f456e",
@@ -784,7 +784,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "1655b2e423831d46f4138ae6739c8a63",
@@ -800,7 +800,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "8f4b1ffd48ba6a003d19a2ea4994b772",
@@ -816,7 +816,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "67d57b4ad6dd51572e88f9be6afbd362",
@@ -832,7 +832,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "c6986b43c00e8f014525c8d0619190ce",
@@ -848,7 +848,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "7fa9878ad6dd5cca8627b5d148888b21",
@@ -864,7 +864,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "ed58bb53121d82f0101b1bdc3917f440",
@@ -880,7 +880,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "f5d44a86862d5679cfc61ec34b2ddb9c",
@@ -896,7 +896,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "abad239a7ffa748fbb29c9bddcd84852",
@@ -912,7 +912,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "8c6a59fbf3c2df8e71017214db703040",
@@ -928,7 +928,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "78b3f862ff700d6fc48dc51c7bb240f9",
@@ -944,7 +944,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "c72ed961f07d7676c6a1ee6bd88e76d5",
@@ -960,7 +960,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "108bb86ec2906bb547e85a2c74cc69aa",
@@ -976,7 +976,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "11b149400a5fae284c0aa2ddb8fd006f",
@@ -992,7 +992,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "51785bd43cc190490bb80ad6dac99694",
@@ -1008,263 +1008,263 @@
       "validUntil": "2027-01-10",
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "b6fd8a8f5c781dd5f44324f2b4fdb166",
+      "id": "f4852ab2c3e5696cdc5a9ad45da4d0b4",
       "storeId": "monoprix",
-      "name": "Purée de marron et pointe de crème fraîche",
-      "brand": "FLORETTE",
-      "price": 3.56,
-      "originalPrice": 4.75,
-      "unitPrice": "9€89 le kg",
+      "name": "Ravioli niçois",
+      "brand": "A. CAPELLA",
+      "price": 3.37,
+      "originalPrice": 4.49,
+      "unitPrice": "13€46 le kg",
       "deal": "-50% sur le 2ème article immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/81ab0397-aa00-4289-9940-a723f5a5b9db/5fcaac06-d094-46d7-8151-9caf962f661b.jpg",
+      "imageUrl": "https://content-media.bonial.biz/6b7e3fb8-7541-4360-a8a5-43e43b03ac2c/e931d74c-f450-4c98-85d7-c1890574ee66.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "1e962170e3672c1837aed313ad6a543b",
+      "id": "89f8bc78d1a19612d5dc28aec4d8882f",
       "storeId": "monoprix",
-      "name": "Lait de coco",
-      "brand": "SUZI WAN",
-      "price": 2.68,
+      "name": "Bavette d’aloyau à griller en caissette",
+      "brand": null,
+      "price": 22.9,
       "originalPrice": null,
-      "unitPrice": null,
-      "deal": "-50% sur le 2ème article avec la carte M', soit 0€90 cagnottés",
-      "imageUrl": "https://content-media.bonial.biz/153960de-083c-45df-ae58-6db6ae60ef69/36162414-94ef-4361-9037-72fd948e63cb.jpg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "loyalty": "-50% sur le 2ème article avec la carte M', soit 0€90 cagnottés",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "2174fe8342d408fd9cb411e2e0be5666",
-      "storeId": "monoprix",
-      "name": "Raclette en tranches classique au lait de montagne",
-      "brand": "RichesMonts",
-      "price": 3.71,
-      "originalPrice": 4.94,
-      "unitPrice": "12,35 € le kg",
-      "deal": "-50% sur le 2ème article immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/08583ca0-d1a6-45d2-b9e2-b43f63638093/2fd97afb-bb69-4ded-8347-935d37d47fd6.jpg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "ad191048fe7925dedeb2f6444eb72332",
-      "storeId": "monoprix",
-      "name": "Brosse à dents électrique Vitality Pro noir",
-      "brand": "Oral-B",
-      "price": 26.95,
-      "originalPrice": 38.5,
-      "unitPrice": null,
-      "deal": "-30% immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/3c750722-4e25-4689-9f6c-46c10e59543f/51252dab-05fa-4ad1-a5f1-b76faa4c9eee.jpg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "e9338a644a0d1ac278a6fdb0c817dd6a",
-      "storeId": "monoprix",
-      "name": "Rôti de chapon farci morilles armagnac",
-      "brand": "MAITRE COQ",
-      "price": 14.99,
-      "originalPrice": null,
-      "unitPrice": "21,41 € le kg",
+      "unitPrice": "Le kg : 22,90€",
       "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/9c55e0af-495a-43b8-ac7f-0968495ed212/2fd33856-5368-42c8-a776-6c9139fdbbd6.jpg",
+      "imageUrl": "https://content-media.bonial.biz/e46cffd7-b882-477f-bfbd-aa1a48fe96c9/b1de5865-03a1-4c23-a0de-bd766e4b3359.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "a3ac1cc3c71e7006d8ad879b003840eb",
+      "id": "6c522255272e0114233574fa65fd8ff5",
       "storeId": "monoprix",
-      "name": "Tablette chocolat lait",
-      "brand": "Nestlé dessert",
-      "price": 7.67,
-      "originalPrice": 10.95,
-      "unitPrice": "15€03 le kg",
-      "deal": "-60% sur le 2ème article",
-      "imageUrl": "https://content-media.bonial.biz/3829f346-98dd-4869-889e-74798aedad70/18cfcf4d-9e44-4d8a-84ce-7bb2dbf76dd6.jpg",
+      "name": "Jus de pomme pétillant L'Original",
+      "brand": "CHAMPOMY",
+      "price": 2.92,
+      "originalPrice": 3.65,
+      "unitPrice": "3€90 le litre",
+      "deal": "-40% sur le 2ème article, immédiatement,",
+      "imageUrl": "https://content-media.bonial.biz/2dde97ce-b85f-4eaa-b58e-0c51c42449be/8beaf9b6-a2eb-4dae-b738-485258d5d506.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "f13780edf3c0d1281ce0031a58046b06",
+      "id": "ba456a2968f741d43c8c16db21f47728",
       "storeId": "monoprix",
-      "name": "Whisky Héritage",
-      "brand": "FONDAUDÈGE",
-      "price": 30.5,
-      "originalPrice": 35.5,
-      "unitPrice": "43,58 le litre",
-      "deal": "-5€ immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/a07bfe0a-609d-4a07-b458-18336e1366c4/e9cf5db7-16b4-45e9-8a99-4e769f7d9c4d.jpg",
+      "name": "Tablette de chocolat lait fondant",
+      "brand": "LINDT",
+      "price": 4.03,
+      "originalPrice": 5.38,
+      "unitPrice": null,
+      "deal": "-50% sur le 2ème article soit 1,35 € cagnottés sur la carte",
+      "imageUrl": "https://content-media.bonial.biz/b9dfcffa-c12a-4e22-95ab-39801dd86b05/ed37d06d-44fc-47d3-a737-c6c7a63316ab.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "loyalty": "-50% sur le 2ème article soit 1,35 € cagnottés sur la carte",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "87be2f217f751bf3b9758f87933a3cec",
+      "id": "25c8ef21a1ee3b42fe3f25d0a9fa65a8",
       "storeId": "monoprix",
-      "name": "Quenelles fraîches brochet aux écrevisses",
-      "brand": "GIRAUDET",
-      "price": 4.91,
-      "originalPrice": 6.55,
-      "unitPrice": "15€35 le kg",
+      "name": "Jeunes pousses douces",
+      "brand": "Florette",
+      "price": 1.64,
+      "originalPrice": 2.19,
+      "unitPrice": "16,40€ le kg",
       "deal": "-50% sur le 2ème article immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/50da150c-d9e8-42d3-b6a9-aeae527ae307/2fa2a9ff-6098-4360-b060-bdd7bf10afa8.jpg",
+      "imageUrl": "https://content-media.bonial.biz/5bd5f862-4413-4669-a2df-193c79537336/c60dff8e-5b8d-4238-b0d1-d4d7eb7145dc.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "c045031be5fd7fef0b654e876b9477f7",
+      "id": "c84ea626a3028a9cb25aa20967faf079",
       "storeId": "monoprix",
-      "name": "Coeur de filet de saumon fumé 80 ans éclats d’amandes & pistaches à saupoudrer",
-      "brand": "LABEYRIE",
-      "price": 12.47,
-      "originalPrice": 18.9,
-      "unitPrice": "39€97 le kg",
-      "deal": "-34% IMMÉDIATEMENT",
-      "imageUrl": "https://content-media.bonial.biz/1dc1491e-7266-4ff6-9e3b-c0f8fc9ebe26/main.jpg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "19f365714172ab9bd07b0295407c0b01",
-      "storeId": "monoprix",
-      "name": "Whisky",
-      "brand": "Sir Edward's",
-      "price": 14.25,
-      "originalPrice": 15.25,
-      "unitPrice": "20€36 le litre",
-      "deal": "-1€ IMMÉDIATEMENT",
-      "imageUrl": "https://content-media.bonial.biz/fc8a1146-4686-4ea4-892d-f1b1353f9fd2/645872af-5adc-44fa-a10f-fb220898012e.jpg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "ce4108f2e60ac3ff564cbb83c770f01c",
-      "storeId": "monoprix",
-      "name": "Médaillons de boeuf sauce foie gras",
-      "brand": "CHARAL",
-      "price": 6.39,
-      "originalPrice": 7.99,
-      "unitPrice": "26,63 le kg",
+      "name": "Escalopes de dinde",
+      "brand": "LA NOUVELLE AGRICULTURE",
+      "price": 22,
+      "originalPrice": 27.5,
+      "unitPrice": "22 € le kg",
       "deal": "-20% immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/d45dc618-70a7-4635-a225-b55f8672338b/c6591e8d-cb25-4ddf-8c18-1fa6fd3ee553.jpg",
+      "imageUrl": "https://content-media.bonial.biz/cd323766-59ed-4037-94fb-af894566bb7d/b8eff4e6-81c8-41c3-9c82-cac3fa16835b.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "b3465e476ec0958a35d424c79bd5d443",
+      "id": "816d5f6e8a66194d6463cbf28f13fc5d",
       "storeId": "monoprix",
-      "name": "Figurine Sonic",
-      "brand": "Jada",
-      "price": 3.99,
+      "name": "Gel douche reload homme 5-en-1",
+      "brand": "AXE",
+      "price": 2.21,
+      "originalPrice": 3.15,
+      "unitPrice": "0,89€ les 100 ml",
+      "deal": "-60% sur le 2ème article immédiatement",
+      "imageUrl": "https://content-media.bonial.biz/d2e0a0f8-148a-406a-a80b-d9c9a6ac82f6/8e2e195a-e9be-4af0-ab31-b956df8ebcaa.jpg",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Monoprix",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "f2a5c7ccb711631376512e70f6a2123b",
+      "storeId": "monoprix",
+      "name": "La truffette truffe noire 3%",
+      "brand": "CHRISTOPHE FROMAGER",
+      "price": 5,
+      "originalPrice": null,
+      "unitPrice": "38,46 € le kg",
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/a07495ce-e7de-47b4-a83f-859c1bccea25/fcf7f7af-4012-4f76-bc15-c43b2dbaf772.jpg",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Monoprix",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "2c5ccf466db9343a503fc270ed30f1a6",
+      "storeId": "monoprix",
+      "name": "Aiguillettes de canard",
+      "brand": "MONOPRIX",
+      "price": 19.43,
+      "originalPrice": 25.9,
+      "unitPrice": "Le kg : 19,43 €",
+      "deal": "-50% sur le 2ème article immédiatement",
+      "imageUrl": "https://content-media.bonial.biz/7f7f4883-0801-4a9f-b266-1e1d67cc00fd/5062d789-8d78-4b8c-9373-7500ab157bd1.jpg",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Monoprix",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "241a5ef8854fc5b5006d2737c74c554b",
+      "storeId": "monoprix",
+      "name": "Pain d’épices",
+      "brand": "“Monoprix x Noëmie Honiat”",
+      "price": 5.9,
       "originalPrice": null,
       "unitPrice": null,
       "deal": null,
-      "imageUrl": "https://content-media.bonial.biz/fd7f6cc8-785e-4eba-a2e0-4d815a5c6602/7e5b467b-0e7a-4ca8-8dc4-b266f888387d.jpg",
+      "imageUrl": "https://content-media.bonial.biz/232a1c38-6553-4d03-94d2-9c7b7a4e9414/cdbc73f5-f16d-47b1-add4-31d285d7b9c7.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "2bb743184927958405570d98d1a48ff3",
+      "id": "98797f580f537dd16b222fa6a2ea722b",
       "storeId": "monoprix",
-      "name": "Le crottin de chèvre",
-      "brand": "RIANS",
-      "price": 5.02,
-      "originalPrice": 6.7,
-      "unitPrice": "2€51 l'unité",
-      "deal": "-50% sur le 2ème article avec la carte monoprix, soit 1€68 cagnottés",
-      "imageUrl": "https://content-media.bonial.biz/6d4a9e70-c474-4ead-9bf8-eb41e75df606/644439c0-284d-41e9-acd8-acd035f46e8b.jpg",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-31",
-      "source": "https://www.bonial.fr/Enseignes/Monoprix",
-      "loyalty": "-50% sur le 2ème article avec la carte monoprix, soit 1€68 cagnottés",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "8fb3239af7af68a30c10776c6ea3665e",
-      "storeId": "monoprix",
-      "name": "Tablettes lave-vaisselle 30 minutes Miracle citron",
-      "brand": "FAIRY",
-      "price": 8.94,
-      "originalPrice": 14.9,
-      "unitPrice": "17,53€ le kg",
-      "deal": "-80% sur le 2ème article immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/d0cbd35d-2d5a-4948-a641-28ab34f2a69b/a71a9354-df0b-485c-8485-3b02d46c6c9f.jpg",
+      "name": "Pomme dauphine",
+      "brand": "McCain",
+      "price": 2.99,
+      "originalPrice": 3.99,
+      "unitPrice": "4.99€ le kg",
+      "deal": "-50% sur le 2ème article immédiatement",
+      "imageUrl": "https://content-media.bonial.biz/fd0707cd-7c65-4dc6-bf2c-c80801f9884d/1bac5919-801a-4a37-913c-bf6c4c843059.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "c482c515aa5f7d788f70e2c8b8f5d244",
+      "id": "49690470c959ae6a9a4d986d82473ae6",
       "storeId": "monoprix",
-      "name": "Porto The Tawny Mature Reserve avec étui",
-      "brand": "Graham's",
-      "price": 19.4,
-      "originalPrice": 20.9,
-      "unitPrice": "25.87 le litre",
-      "deal": "-1.50 € IMMÉDIATEMENT",
-      "imageUrl": "https://content-media.bonial.biz/65e959f3-d369-4239-9724-191f47c087db/547c8c0a-d74b-492f-9758-c5136e60a6de.jpg",
+      "name": "Gourdes pommes sans sucres ajoutés",
+      "brand": "RAMDAM SOCIAL",
+      "price": 2.14,
+      "originalPrice": 2.85,
+      "unitPrice": "5.94€ le kg",
+      "deal": "-50% sur le 2ème article immédiatement",
+      "imageUrl": "https://content-media.bonial.biz/a7a87c94-6c21-40bb-8674-a39fd8bee5bd/8015b19d-78a2-48bf-98a5-fb9220a00beb.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "410f99adf9a9771302c277543ce92383",
+      "id": "c4d1d626df4c98d69cd75059d218cc33",
       "storeId": "monoprix",
-      "name": "Pâtes fraîches girasoli ricotta épinards",
-      "brand": "LUSTUCRU",
-      "price": 2.77,
-      "originalPrice": 4.19,
-      "unitPrice": "11,06€ le kg",
-      "deal": "-68% sur le 2ème article immédiatement",
-      "imageUrl": "https://content-media.bonial.biz/1ea8d47d-35f0-4ea0-90ea-f09bcffe1e4f/45344f5c-d068-489b-807f-ce7f99dea87d.jpg",
+      "name": "Coffret cadeau Loisirs en duo",
+      "brand": "WONDERBOX",
+      "price": 49.9,
+      "originalPrice": null,
+      "unitPrice": null,
+      "deal": null,
+      "imageUrl": "https://content-media.bonial.biz/e3969516-7224-4842-ad30-f03c84fa0bdb/37b0a80f-d294-4765-a76d-765e8a9b9f78.jpg",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "4df93dfaef6cb8a21a1636b9269f5df7",
+      "storeId": "monoprix",
+      "name": "Bière blonde",
+      "brand": "Stella Artois",
+      "price": 4.34,
+      "originalPrice": 5.79,
+      "unitPrice": "2.90 € le litre",
+      "deal": "-50% sur le 2ème article, immédiatement,",
+      "imageUrl": "https://content-media.bonial.biz/31cd44e0-8048-463e-b5c4-996c9223dc73/5160b0c3-2030-4186-af3c-93735578a0c0.jpg",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Monoprix",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "b7e4bb1d7233a5393646267796cdba72",
+      "storeId": "monoprix",
+      "name": "Thé earl grey Bio",
+      "brand": "Les 2 Marmottes",
+      "price": 4.99,
+      "originalPrice": 6.65,
+      "unitPrice": "9.99 les 100 g",
+      "deal": "-25% IMMÉDIATEMENT",
+      "imageUrl": "https://content-media.bonial.biz/5b7f2180-06de-4ae2-98ba-bd2271243783/3b37d470-db05-40e6-af86-5704a3a67237.jpg",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Monoprix",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "6c7b916cac0833ee9ff9e331d77f1304",
+      "storeId": "monoprix",
+      "name": "Tequila Blanco Agave Azul",
+      "brand": "Astral",
+      "price": 19.47,
+      "originalPrice": 22.9,
+      "unitPrice": "27,82 le litre",
+      "deal": "-15% immédiatement",
+      "imageUrl": "https://content-media.bonial.biz/ad10706a-4c55-4dbd-85df-5458a0c82bb9/9bffb6e9-c391-46f6-b608-d8f32cd60e6e.jpg",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-31",
+      "source": "https://www.bonial.fr/Enseignes/Monoprix",
+      "loyalty": null,
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "cdfeb1d2eeac6089250fbd90d595306b",
@@ -1280,7 +1280,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "964399578c489140d7477a02b5a9e447",
@@ -1296,7 +1296,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "d059062bfc98d9476dd44419b708145f",
@@ -1312,7 +1312,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "edf83fd9cf08131364d42781702e92ca",
@@ -1328,7 +1328,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "049f45491a71ce7879f2a73d3d0212cd",
@@ -1344,7 +1344,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "36c8a45364b9a0c04243cb700c3ad1d8",
@@ -1360,7 +1360,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "dc0d86b81694a646bcc883e992e58466",
@@ -1376,7 +1376,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "a2867fed1eeca957608418ded34c0ebe",
@@ -1392,7 +1392,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "4742a2e178c59d564b8b572fa6c15673",
@@ -1408,7 +1408,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "e867b68d859c5238d0775fd048664e16",
@@ -1424,7 +1424,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "1532b76ba108b8e617f18059303a64c3",
@@ -1440,7 +1440,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "6831a3513b06a2d6fff9e453b1676887",
@@ -1456,7 +1456,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "0252a48f0e4c1cf0e0e9e2e94ec578c5",
@@ -1472,7 +1472,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "cccdac62739686182c35c5e28c969b40",
@@ -1488,7 +1488,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "ba5c5f66f31f6e0203f275a90f867930",
@@ -1504,7 +1504,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "b4a2520e4aa6d7062fa8be494b149d29",
@@ -1520,23 +1520,11 @@
       "validUntil": "2026-12-31",
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "loyalty": null,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     }
   ],
   "locationLabel": "Paris 75003",
   "catalogues": [
-    {
-      "id": "40404b7043e2181c2887b418ab9c1d21",
-      "storeId": "carrefour",
-      "title": "Prêt pour un Noël magique ?",
-      "url": "https://www.bonial.fr/Enseignes/Carrefour",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-30",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "stale": false,
-      "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
     {
       "id": "b789c2c16d1583243ed7a30a04306bc4",
       "storeId": "carrefour",
@@ -1547,7 +1535,19 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "40404b7043e2181c2887b418ab9c1d21",
+      "storeId": "carrefour",
+      "title": "Prêt pour un Noël magique ?",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-30",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "ba9ab96f87a142e71a506f1cee7c87d0",
@@ -1559,7 +1559,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "9775c572eebfefa3a2a55f0438485378",
@@ -1571,19 +1571,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "1027709ea1d86975b5285669a2d8a395",
-      "storeId": "carrefour",
-      "title": "Le marché de Noël de nos régions",
-      "url": "https://www.bonial.fr/Enseignes/Carrefour",
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-28",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "stale": false,
-      "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "84687f5fd54857ee41421b7ceda0b71b",
@@ -1595,10 +1583,10 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "ffec46e0265eb748171298330741d522",
+      "id": "9023519a3d591e1acc8e7874cb1e12df",
       "storeId": "carrefour",
       "title": "Prêt pour un Noël magique ?",
       "url": "https://www.bonial.fr/Enseignes/Carrefour",
@@ -1607,7 +1595,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "3ee8f749b8818934bb06332c4307b4f5",
@@ -1619,19 +1607,7 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
-    },
-    {
-      "id": "7111b58c814c4b817e8e8849d0180ecd",
-      "storeId": "carrefour",
-      "title": "Carrefour",
-      "url": "https://www.bonial.fr/Enseignes/Carrefour",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-28",
-      "source": "https://www.bonial.fr/Enseignes/Carrefour",
-      "stale": false,
-      "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "795bde1b0ff2ab0f167445235d2d7ce9",
@@ -1643,10 +1619,10 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "0f4df76ddba97640fc928691676dba7e",
+      "id": "ca824abf4ade4ad23ad5d115243e7a50",
       "storeId": "carrefour",
       "title": "LE BLANC",
       "url": "https://www.bonial.fr/Enseignes/Carrefour",
@@ -1655,7 +1631,19 @@
       "source": "https://www.bonial.fr/Enseignes/Carrefour",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "9d2ae2b0497958bad016ae846b2a3491",
+      "storeId": "carrefour",
+      "title": "Carrefour",
+      "url": "https://www.bonial.fr/Enseignes/Carrefour",
+      "validFrom": "2026-12-29",
+      "validUntil": "2027-01-11",
+      "source": "https://www.bonial.fr/Enseignes/Carrefour",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "359bdda14a69fe0d237f4b1413fb93be",
@@ -1667,7 +1655,7 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "fb7c1e8b9c76db204384aca4ac26e436",
@@ -1679,7 +1667,7 @@
       "source": "https://www.bonial.fr/Enseignes/E-Leclerc",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "e64b6093b7458a8a4b2e2fdeec1061ce",
@@ -1691,7 +1679,31 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "ddc31f632487e0ff94567a8cdd2b79d4",
+      "storeId": "intermarche",
+      "title": "TENDANCES BLANC 2030",
+      "url": "https://www.bonial.fr/Enseignes/Intermarche",
+      "validFrom": "2026-12-29",
+      "validUntil": "2027-01-10",
+      "source": "https://www.bonial.fr/Enseignes/Intermarche",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "d246c8006bb8c809e201bc96be6be396",
+      "storeId": "intermarche",
+      "title": "Intermarché",
+      "url": "https://www.bonial.fr/Enseignes/Intermarche",
+      "validFrom": "2026-12-29",
+      "validUntil": "2027-01-10",
+      "source": "https://www.bonial.fr/Enseignes/Intermarche",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "dc46a42cc9398335f71ff6a4d050c213",
@@ -1703,7 +1715,7 @@
       "source": "https://www.bonial.fr/Enseignes/Intermarche",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "b0b710543c9b73a7301049ae93b6416b",
@@ -1714,7 +1726,7 @@
       "validUntil": "2027-01-10",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "22d5847edf9d713fb0673850d59335b7",
@@ -1725,7 +1737,7 @@
       "validUntil": "2027-01-05",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "8fa658097793d21c0a1bdd371a35c02a",
@@ -1736,7 +1748,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "a98fb703a532488123d78b8f0064bc26",
@@ -1747,7 +1759,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "1c5ea5047a4eaa10b44ab0525a32e192",
@@ -1758,7 +1770,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "d306177708a1fc4daf0bbe2950b7dfa9",
@@ -1769,7 +1781,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "e30aab226ba5075b8a2e7be6d829429d",
@@ -1780,7 +1792,7 @@
       "validUntil": "2027-01-09",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "29cde8867bf5bd627f108b2f6c922421",
@@ -1791,7 +1803,7 @@
       "validUntil": "2026-12-31",
       "source": "https://www.auchan.fr/catalogue/",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "d0837c6ecfef17ebc0299ed69cca2e19",
@@ -1803,7 +1815,7 @@
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "679d7f56a9b04664c7b1ebce21fd20c1",
@@ -1815,7 +1827,7 @@
       "source": "https://www.bonial.fr/Enseignes/Auchan",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "dc2f5c272089c83d2087efb67d65ac44",
@@ -1826,7 +1838,7 @@
       "validUntil": null,
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "9715d45d1daed649da3eaf64af0c8d7f",
@@ -1837,7 +1849,7 @@
       "validUntil": "2027-01-06",
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "b67f79d89d116d1706f5f697d2f253c9",
@@ -1848,7 +1860,7 @@
       "validUntil": "2026-12-30",
       "source": "https://www.lidl.fr/c/catalogues-en-ligne/s10017753",
       "stale": false,
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "228fc7d86c85e72e6758a7042f7b28f4",
@@ -1860,19 +1872,31 @@
       "source": "https://www.bonial.fr/Enseignes/Lidl",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
-      "id": "ffe9e5e11647a6a3992d0e379cb6a285",
+      "id": "1b127e7607b2e48541dab4aba5e6c865",
       "storeId": "aldi",
       "title": "FÊTES DE LA TENTATION",
       "url": "https://www.bonial.fr/Enseignes/Aldi",
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-28",
+      "validFrom": "2026-12-29",
+      "validUntil": "2027-01-04",
       "source": "https://www.bonial.fr/Enseignes/Aldi",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "544f1fda0ae8e77b32a74aa5938e30ff",
+      "storeId": "superu",
+      "title": "SUPER U",
+      "url": "https://www.bonial.fr/Enseignes/Super-U",
+      "validFrom": "2026-12-29",
+      "validUntil": "2027-01-10",
+      "source": "https://www.bonial.fr/Enseignes/Super-U",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "3b3ae873d9770b698e71e4a184e12c25",
@@ -1884,7 +1908,19 @@
       "source": "https://www.bonial.fr/Enseignes/Super-U",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "2a470303cbe09b1304a71dc214c71467",
+      "storeId": "superu",
+      "title": "VENTES EXCEPTIONNELLES",
+      "url": "https://www.bonial.fr/Enseignes/Super-U",
+      "validFrom": "2026-12-29",
+      "validUntil": "2027-01-10",
+      "source": "https://www.bonial.fr/Enseignes/Super-U",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "ada7d4f9a911470e6ac21e5143e54c05",
@@ -1896,7 +1932,7 @@
       "source": "https://www.bonial.fr/Enseignes/Monoprix",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     },
     {
       "id": "4715555f114cdf40f2cbce3af8387cb2",
@@ -1920,7 +1956,19 @@
       "source": "https://www.bonial.fr/Enseignes/Netto",
       "stale": false,
       "linkType": "sourcePage",
-      "fetchedAt": "2026-12-28T12:42:06.998Z"
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
+    },
+    {
+      "id": "37082c6e0b9ee04b0b3171271d8d2773",
+      "storeId": "netto",
+      "title": "Netto",
+      "url": "https://www.bonial.fr/Enseignes/Netto",
+      "validFrom": "2026-12-29",
+      "validUntil": "2027-01-11",
+      "source": "https://www.bonial.fr/Enseignes/Netto",
+      "stale": false,
+      "linkType": "sourcePage",
+      "fetchedAt": "2026-12-29T11:53:01.156Z"
     }
   ],
   "stores": [
