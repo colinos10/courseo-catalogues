@@ -220,5 +220,27 @@
  "reflets de france noix de st jacques de normandie surgelees": {
   "off": null,
   "checkedAt": 1797936946973
+ },
+ "galette frangipane 6 parts": {
+  "off": {
+   "code": "3276550576105",
+   "name": "Galette frangipane 8/10 parts",
+   "quantity": "640 g",
+   "nutriScore": null,
+   "ecoScore": "d",
+   "novaGroup": 4,
+   "ingredients": "Pâte feuilletée 57,3% : farine de _blé_ (dont _gluten_ de _blé_), _beurre_ 19,2%, eau, sel.\nGarniture 40,1% : _beurre_ 9,2%, poudre d'_amandes_ 9,3%, sucre, _œufs_, _lait_ écrémé, eau, rhum, préparation pour crème pâtissière (amidon de _blé_, arôme vanille), arôme _amande_ amère.\nDécor 2,6% : sucre,  eau, _œufs_.",
+   "energyKcal": null,
+   "fat": null,
+   "saturatedFat": null,
+   "sugars": null,
+   "salt": null,
+   "proteins": null
+  },
+  "checkedAt": 1798804810194
+ },
+ "ariel sur toute la lessive liquide": {
+  "off": null,
+  "checkedAt": 1798804810194
  }
 }
